@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-11-30",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -12,19 +12,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/entrevistas/montse-boix-pintora-de-beceite-la-acuarela-es-como-la-vida-tu-lo-planificas-todo-pero-el-agua-a-veces-decide-por-su-cuenta",
    "end": "2027-01-03"
-  },
-  {
-   "id": "congreso-del-bienestar-y-el-amor-2026-11-27",
-   "title": "Congreso del Bienestar y el Amor",
-   "date": "2026-11-27",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Congresos",
-   "desc": "Duodécima edición bajo el lema 'Amor y deseo', con ponencias, debates y actuaciones de Fernandisco y Sole Giménez.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "end": "2026-11-29",
-   "time": "20:00"
   },
   {
    "id": "xi-congreso-del-bienestar-y-el-amor-cadena-ser-2026-11-28",
