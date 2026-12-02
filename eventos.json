@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-02",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -14,16 +14,16 @@
    "end": "2027-01-03"
   },
   {
-   "id": "xi-congreso-del-bienestar-y-el-amor-cadena-ser-2026-11-28",
-   "title": "XI Congreso del Bienestar y el Amor (Cadena SER)",
-   "date": "2026-11-28",
-   "place": "Teatro Marín",
+   "id": "proyeccion-de-vivir-ciclo-conciencia-con-cine-2026-12-02",
+   "title": "Proyección de 'Vivir' (Ciclo Conciencia con Cine)",
+   "date": "2026-12-02",
+   "place": "Sede de Cáritas Teruel",
    "zona": "ciudad",
-   "cat": "Congresos",
-   "desc": "Charlas sobre el amor y el bienestar. Fechas por confirmar.",
-   "source": "festivalesdeespana.com",
-   "url": "https://www.festivalesdeespana.com/festival/congreso-del-bienestar-y-el-amor-cadena-ser-teruel",
-   "end": "2026-11-30"
+   "cat": "Cine",
+   "desc": "Proyección de la película 'Vivir' de Oliver Hermanus dentro del ciclo Conciencia con Cine.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura",
+   "time": "19:00"
   },
   {
    "id": "encendido-de-las-luces-de-navidad-2026-12-03",
@@ -37,6 +37,56 @@
    "url": "https://ecodeteruel.tv/teruel-encendera-sus-luces-de-navidad-el-3-de-diciembre-con-una-chocolatada-y-villancicos-escolares/"
   },
   {
+   "id": "exposicion-cielos-de-alabastro-de-oscar-blanch-2026-12-04",
+   "title": "Exposición 'Cielos de alabastro' de Óscar Blanch",
+   "date": "2026-12-04",
+   "place": "Sala Municipal de Exposiciones de Alcañiz",
+   "zona": "provincia",
+   "cat": "Arte",
+   "desc": "Exposición itinerante de pintura sobre alabastro creada por el artista Óscar Blanch.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/la-exposicion-cielos-de-alabastro-de-oscar-blanch-cierra-su-itinerancia-en-alcaniz",
+   "end": "2026-12-18",
+   "time": "19:00"
+  },
+  {
+   "id": "fitruf-2026-feria-internacional-de-la-trufa-2026-12-05",
+   "title": "FITRUF 2026 - Feria Internacional de la Trufa",
+   "date": "2026-12-05",
+   "place": "Sarrión",
+   "zona": "provincia",
+   "cat": "Ferias",
+   "desc": "25ª edición de la Feria Internacional de la Trufa con más de 40 empresas expositoras, venta de trufa y la Taberna Fitruf.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/comarcas/fitruf-prohibe-a-los-expositores-ofrecer-degustaciones-de-productos-con-aroma",
+   "end": "2026-12-07",
+   "time": "10:00"
+  },
+  {
+   "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-2026-12-10",
+   "title": "Ciclo Seguimos Aquí: Vamos a contar mentiras",
+   "date": "2026-12-10",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Encuentro con David Trueba y David Lozano. Actividad gratuita con inscripción previa en fundacionibercaja.es.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:00"
+  },
+  {
+   "id": "gala-50-aniversario-de-amigos-de-la-jota-2026-12-11",
+   "title": "Gala 50 aniversario de Amigos de la Jota",
+   "date": "2026-12-11",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Gala especial de la Agrupación Artística Amigos de la Jota para conmemorar medio siglo de historia y difusión del folclore aragonés.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/amigos-de-la-jota-celebra-su-50-aniversario-con-una-gala-especial-en-el-teatro-marin",
+   "time": "19:30"
+  },
+  {
    "id": "xxi-carrera-solidaria-por-la-discapacidad-2026-12-13",
    "title": "XXI Carrera Solidaria por la Discapacidad",
    "date": "2026-12-13",
@@ -48,13 +98,37 @@
    "url": "https://ecodeteruel.tv/la-xxi-carrera-solidaria-por-la-discapacidad-se-celebrara-el-13-de-diciembre-en-teruel/"
   },
   {
+   "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
+   "title": "Concierto solidario Burearte: Nos vemos en la plaza 2026",
+   "date": "2026-12-18",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Concierto solidario a beneficio de la Asociación Española Contra el Cáncer a cargo del grupo Burearte.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:30"
+  },
+  {
+   "id": "un-viaje-sin-retorno-2026-12-19",
+   "title": "Un viaje sin retorno",
+   "date": "2026-12-19",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Teatro",
+   "desc": "Obra de Alex Gadea dirigida por Ernesto Caballero y protagonizada por Ana Ruiz y Alex Gadea. Entradas de 18 € a 22 € + gastos.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "20:00"
+  },
+  {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto - Más vale solo que ciento volando Revolution",
+   "title": "Edu Soto: Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas por 20 € + GG.",
+   "desc": "Espectáculo de comedia y humor improvisado a cargo de Edu Soto. Entradas por 20 € + gastos en giglon.com.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
