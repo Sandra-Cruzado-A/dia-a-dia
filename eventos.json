@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-05",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -24,18 +24,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/la-exposicion-cielos-de-alabastro-de-oscar-blanch-cierra-su-itinerancia-en-alcaniz",
    "end": "2026-12-18",
-   "time": "19:00"
-  },
-  {
-   "id": "presentacion-del-segundo-poemario-de-ismael-diallo-cami-2026-12-04",
-   "title": "Presentación del segundo poemario de Ismael Diallo ‘Cami’",
-   "date": "2026-12-04",
-   "place": "Salón del Obispado de Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "El escritor Ismael Diallo presenta su segundo poemario publicado en un acto acompañado por Jesús Cuesta.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ismael-diallo-cami-presenta-este-viernes-su-segundo-poemario",
    "time": "19:00"
   },
   {
@@ -76,16 +64,39 @@
    "time": "18:00"
   },
   {
-   "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-2026-12-10",
-   "title": "Ciclo Seguimos Aquí: «Vamos a contar mentiras» con David Trueba y David Lozano",
+   "id": "concierto-ensemble-ad-libitum-2026-12-05",
+   "title": "Concierto Ensemble Ad Libitum",
+   "date": "2026-12-05",
+   "place": "Iglesia-auditorio de Albarracín",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Clausura de la 27ª edición del Ciclo de Música de la Fundación Santa María con La Gran Partita de Mozart. Entrada libre.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ad-libitum-cierra-este-sabado-el-ciclo-de-musica-de-la-fundacionsanta-maria",
+   "time": "19:30"
+  },
+  {
+   "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-con-david-trueba-2026-12-10",
+   "title": "Ciclo Seguimos Aquí: Vamos a contar mentiras",
    "date": "2026-12-10",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Charlas",
-   "desc": "Encuentro con David Trueba y David Lozano en el Teatro Marín. Entrada gratuita con inscripción previa en fundacionibercaja.es.",
+   "desc": "Charla y encuentro con David Trueba y David Lozano dentro del ciclo Seguimos Aquí. Gratuito con inscripción previa.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:00"
+  },
+  {
+   "id": "ficcion-sonora-el-principito-y-la-navidad-2026-12-10",
+   "title": "Ficción sonora 'El Principito y la Navidad'",
+   "date": "2026-12-10",
+   "place": "Auditorio de San Julián, Teruel",
+   "zona": "ciudad",
+   "cat": "Teatro",
+   "desc": "Ficción radiofónica con más de 60 alumnos de la Escuela T de Teatro organizada por Fundación Ibercaja, con recogida solidaria de juguetes.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
   },
   {
    "id": "gala-50-aniversario-de-amigos-de-la-jota-2026-12-11",
@@ -100,13 +111,25 @@
    "time": "19:30"
   },
   {
+   "id": "coloquio-taurino-en-alcorisa-2026-12-11",
+   "title": "Coloquio taurino en Alcorisa",
+   "date": "2026-12-11",
+   "place": "Centro Valero Lecha, Alcorisa",
+   "zona": "provincia",
+   "cat": "Charlas",
+   "desc": "Charla-coloquio taurino con Imanol Sánchez, Iker Fernández 'El Mene' y David Ramírez 'El Peque', moderada por Sergio Hueso.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/tauromaquia/imanol-sanchez-el-mene-y-el-peque-de-coloquio-en-alcorisa",
+   "time": "19:30"
+  },
+  {
    "id": "berrea-trail-race-2026-12-12",
    "title": "Berrea Trail Race",
    "date": "2026-12-12",
    "place": "Orihuela del Tremedal",
    "zona": "provincia",
    "cat": "Deporte",
-   "desc": "Competición de carrera por montaña celebrada en el entorno natural de Orihuela del Tremedal.",
+   "desc": "Prueba deportiva de carrera de montaña Berrea Trail Race en Orihuela del Tremedal.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/orihuela-del-tremedal-acogera-la-berrea-trail-race-el-proximo-12-de-diciembre/"
   },
@@ -123,14 +146,14 @@
   },
   {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
+   "title": "Concierto solidario Burearte 'Nos vemos en la plaza 2026'",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Música de raíz, tradicional y fusión acompañada de destacados cantantes de la provincia y bailarines.",
+   "desc": "Concierto solidario del grupo Burearte en el Teatro Marín.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/eventos/concierto-solidario-burearte-nos-vemos-en-la-plaza-2026",
+   "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
   },
   {
@@ -140,7 +163,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra de Alex Gadea dirigida por Ernesto Caballero y protagonizada por Ana Ruiz y Alex Gadea. Entradas de 18 € a 22 € + gastos.",
+   "desc": "Obra teatral de Alex Gadea dirigida por Ernesto Caballero, con Ana Ruiz y Alex Gadea. Entradas de 18 € a 22 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -164,7 +187,7 @@
    "place": "Comarca del Matarraña",
    "zona": "provincia",
    "cat": "Música",
-   "desc": "Encuentro y concierto navideño tradicional que reúne a todas las bandas de música de la comarca del Matarraña.",
+   "desc": "Decimoséptima edición del encuentro de bandas de música comarcal.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/la-17a-trobada-de-bandes-de-la-comarca-del-matarrana-se-celebrara-el-proximo-19-de-diciembre/"
   },
@@ -174,10 +197,10 @@
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Espectáculo musical familiar de la Banda «Santa Cecilia» y Tobogán y Colibrí. Sesiones a las 17:00 y 19:00 h. Entrada benéfica 5 €.",
+   "cat": "Música",
+   "desc": "Cuento musical navideño con la Banda Santa Cecilia a beneficio de la Asociación de Síndrome de Mowat-Wilson. Sesiones a las 17:00 y 19:00 h. Entrada: 5 €.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/eventos/aladina-y-la-banda-maravillosa-concierto-de-navidad",
+   "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
   },
   {
@@ -192,13 +215,47 @@
    "url": "https://ecodeteruel.tv/monroyo-celebrara-la-6a-edicion-de-la-san-silvestrail-el-proximo-26-de-diciembre/"
   },
   {
+   "id": "mago-tinin-por-que-no-volver-a-ser-nino-2026-12-26",
+   "title": "Mago Tinín: ¿Por qué no volver a ser niño?",
+   "date": "2026-12-26",
+   "place": "Auditorio de San Julián, Teruel",
+   "zona": "ciudad",
+   "cat": "Infantil",
+   "desc": "Espectáculo de magia familiar protagonizado por el Mago Tinín dentro del programa navideño de Fundación Ibercaja.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
+  },
+  {
+   "id": "6-san-silvestrail-de-monroyo-2026-12-26",
+   "title": "6ª San SilvesTrail de Monroyo",
+   "date": "2026-12-26",
+   "place": "Monroyo",
+   "zona": "provincia",
+   "cat": "Deporte",
+   "desc": "Sexta edición de la carrera popular San SilvesTrail en Monroyo.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/monroyo-celebrara-la-6a-edicion-de-la-san-silvestrail-el-proximo-26-de-diciembre/"
+  },
+  {
+   "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
+   "title": "Taller familiar con Espiral de Lana",
+   "date": "2026-12-28",
+   "place": "Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Taller familiar para aprender técnicas de lana, costura, bordado y ganchillo organizado por Fundación Ibercaja. Precio: 20 €.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
+   "time": "17:30"
+  },
+  {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto: «Más vale solo que ciento volando Revolution»",
+   "title": "Edu Soto - Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas por 20 € + GG en giglon.com.",
+   "desc": "Espectáculo de humor improvisado con el cómico y actor Edu Soto. Entradas: 20 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
