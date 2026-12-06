@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05",
+ "updatedAt": "2026-12-06",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -12,6 +12,18 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/entrevistas/montse-boix-pintora-de-beceite-la-acuarela-es-como-la-vida-tu-lo-planificas-todo-pero-el-agua-a-veces-decide-por-su-cuenta",
    "end": "2027-01-03"
+  },
+  {
+   "id": "exposicion-vacios-de-silencio-teruel-natura-2026-12-03",
+   "title": "Exposición «Vacíos de Silencio. Teruel Natura»",
+   "date": "2026-12-03",
+   "place": "Museo Provincial de Teruel",
+   "zona": "ciudad",
+   "cat": "Arte",
+   "desc": "Muestra temporal del artista Ricardo Calero con proyectos de land-art e intervenciones sobre la naturaleza.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/vacios-de-silenciola-naturaleza-modela-completa-y-a-veces-destruye-el-arte-humano",
+   "end": "2027-01-31"
   },
   {
    "id": "exposicion-cielos-de-alabastro-de-oscar-blanch-2026-12-04",
@@ -52,51 +64,64 @@
    "time": "10:00"
   },
   {
-   "id": "concierto-de-barrys-y-23rd-bell-2026-12-05",
-   "title": "Concierto de Barrys y 23rd Bell",
+   "id": "feria-monografica-de-la-trufa-negra-de-sarrion-fitruf-2026-12-05",
+   "title": "Feria Monográfica de la Trufa Negra de Sarrión (Fitruf)",
    "date": "2026-12-05",
-   "place": "Casa de Cultura El Granero, La Puebla de Híjar",
+   "place": "Sarrión",
    "zona": "provincia",
-   "cat": "Música",
-   "desc": "La banda Barrys presenta temas de su próximo EP junto a 23rd Bell en la Semana Cultural. Entrada gratuita.",
+   "cat": "Ferias",
+   "desc": "XXV edición de la feria de la trufa negra con expositores y piezas de excelente calidad.",
    "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/barrys-presentara-los-temas-de-su-proximo-epen-la-puebla-de-hijar",
-   "time": "18:00"
+   "url": "https://www.diariodeteruel.es/comarcas/la-gran-merma-de-la-cosecha-de-trufa-eleva-el-precio-en-fitruf-hasta-los-1500-euros-el-kilo",
+   "end": "2026-12-07"
   },
   {
-   "id": "concierto-ensemble-ad-libitum-2026-12-05",
-   "title": "Concierto Ensemble Ad Libitum",
+   "id": "belen-de-san-pedro-2026-12-05",
+   "title": "Belén de San Pedro",
    "date": "2026-12-05",
-   "place": "Iglesia-auditorio de Albarracín",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Clausura de la 27ª edición del Ciclo de Música de la Fundación Santa María con La Gran Partita de Mozart. Entrada libre.",
+   "place": "Iglesia del Seminario, Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Monumental belén en su 25 aniversario que roza los 100 metros cuadrados e incorpora un nuevo escenario ambientado en Egipto.",
    "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ad-libitum-cierra-este-sabado-el-ciclo-de-musica-de-la-fundacionsanta-maria",
-   "time": "19:30"
+   "url": "https://www.diariodeteruel.es/cultura/el-belen-de-san-pedro-roza-los-cien-metros-cuadrados-en-su-veinticinco-aniversario",
+   "end": "2027-01-06"
   },
   {
-   "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-con-david-trueba-2026-12-10",
-   "title": "Ciclo Seguimos Aquí: Vamos a contar mentiras",
+   "id": "cuentacuentos-en-el-matarrana-2026-12-09",
+   "title": "Cuentacuentos en el Matarraña",
+   "date": "2026-12-09",
+   "place": "La Fresneda, La Portellada, Mazaleón y Valjunquera",
+   "zona": "provincia",
+   "cat": "Infantil",
+   "desc": "Sesiones de cuentacuentos dirigidas al público infantil en varias localidades de la comarca.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/cuentacuentos-en-la-fresneda-la-portellada-mazaleon-y-valjunquera-los-dias-9-y-11-de-diciembre/",
+   "end": "2026-12-11"
+  },
+  {
+   "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-2026-12-10",
+   "title": "Ciclo Seguimos Aquí: «Vamos a contar mentiras»",
    "date": "2026-12-10",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Charlas",
-   "desc": "Charla y encuentro con David Trueba y David Lozano dentro del ciclo Seguimos Aquí. Gratuito con inscripción previa.",
+   "desc": "Encuentro con David Trueba y David Lozano. Actividad gratuita con inscripción previa en fundacionibercaja.es.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:00"
   },
   {
    "id": "ficcion-sonora-el-principito-y-la-navidad-2026-12-10",
-   "title": "Ficción sonora 'El Principito y la Navidad'",
+   "title": "Ficción sonora «El Principito y la Navidad»",
    "date": "2026-12-10",
    "place": "Auditorio de San Julián, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Ficción radiofónica con más de 60 alumnos de la Escuela T de Teatro organizada por Fundación Ibercaja, con recogida solidaria de juguetes.",
+   "desc": "Grabación en vivo con 72 actores de TdeTeatro para Aragón Radio. Incluye recogida benéfica de juguetes a las 19:30 h.",
    "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
+   "url": "https://www.diariodeteruel.es/cultura/mas-de-70-actores-daran-vida-a-una-ficcion-sonora-titulada-el-principito-y-la-navidad",
+   "time": "20:00"
   },
   {
    "id": "gala-50-aniversario-de-amigos-de-la-jota-2026-12-11",
@@ -146,12 +171,12 @@
   },
   {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte 'Nos vemos en la plaza 2026'",
+   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto solidario del grupo Burearte en el Teatro Marín.",
+   "desc": "Actuación benéfica del grupo Burearte en favor de la AECC Teruel.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -163,7 +188,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra teatral de Alex Gadea dirigida por Ernesto Caballero, con Ana Ruiz y Alex Gadea. Entradas de 18 € a 22 €.",
+   "desc": "Montaje de Rualanga Teatro protagonizado por Ana Ruiz y Alex Gadea, con dirección de Ernesto Caballero. Entradas desde 18 € + gg.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -187,7 +212,7 @@
    "place": "Comarca del Matarraña",
    "zona": "provincia",
    "cat": "Música",
-   "desc": "Decimoséptima edición del encuentro de bandas de música comarcal.",
+   "desc": "Encuentro comarcal de bandas de música en el Matarraña.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/la-17a-trobada-de-bandes-de-la-comarca-del-matarrana-se-celebrara-el-proximo-19-de-diciembre/"
   },
@@ -198,10 +223,22 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Cuento musical navideño con la Banda Santa Cecilia a beneficio de la Asociación de Síndrome de Mowat-Wilson. Sesiones a las 17:00 y 19:00 h. Entrada: 5 €.",
+   "desc": "Concierto navideño familiar de la Banda Santa Cecilia. Dos pases (17:00 y 19:00 h). Entradas benéficas a 5 € a favor de Aesmowi.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
+  },
+  {
+   "id": "colonias-de-navidad-de-fundacion-ibercaja-2026-12-22",
+   "title": "Colonias de Navidad de Fundación Ibercaja",
+   "date": "2026-12-22",
+   "place": "Fundación Ibercaja Teruel",
+   "zona": "ciudad",
+   "cat": "Infantil",
+   "desc": "Actividades lúdicas y educativas navideñas para niños de 4 a 12 años orientadas a la conciliación familiar.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
+   "end": "2027-01-05"
   },
   {
    "id": "6-edicion-de-la-san-silvestrail-2026-12-26",
@@ -237,25 +274,36 @@
    "url": "https://ecodeteruel.tv/monroyo-celebrara-la-6a-edicion-de-la-san-silvestrail-el-proximo-26-de-diciembre/"
   },
   {
+   "id": "magia-por-que-no-volver-a-ser-nino-con-mago-tinin-2026-12-26",
+   "title": "Magia: «¿Por qué no volver a ser niño?» con Mago Tinín",
+   "date": "2026-12-26",
+   "place": "Auditorio de San Julián, Teruel",
+   "zona": "ciudad",
+   "cat": "Infantil",
+   "desc": "Espectáculo de magia para el público familiar a cargo del Mago Tinín, dentro de la programación navideña de Fundación Ibercaja.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
+  },
+  {
    "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
    "title": "Taller familiar con Espiral de Lana",
    "date": "2026-12-28",
-   "place": "Teruel",
+   "place": "Fundación Ibercaja Teruel",
    "zona": "ciudad",
-   "cat": "Otros",
-   "desc": "Taller familiar para aprender técnicas de lana, costura, bordado y ganchillo organizado por Fundación Ibercaja. Precio: 20 €.",
+   "cat": "Infantil",
+   "desc": "Taller creativo para aprender técnicas de lana y costura en familia (17:30 a 19:30 h). Precio base de 20 € previa inscripción.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
    "time": "17:30"
   },
   {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto - Más vale solo que ciento volando Revolution",
+   "title": "Edu Soto: «Más vale solo que ciento volando Revolution»",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado con el cómico y actor Edu Soto. Entradas: 20 € + GG.",
+   "desc": "Show de humor e improvisación a cargo de Edu Soto. Entradas por 20 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
