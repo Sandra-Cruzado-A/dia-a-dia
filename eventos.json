@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-08",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -51,31 +51,6 @@
    "end": "2027-01-31"
   },
   {
-   "id": "fitruf-2026-feria-internacional-de-la-trufa-2026-12-05",
-   "title": "FITRUF 2026 - Feria Internacional de la Trufa",
-   "date": "2026-12-05",
-   "place": "Sarrión",
-   "zona": "provincia",
-   "cat": "Ferias",
-   "desc": "25ª edición de la Feria Internacional de la Trufa con más de 40 empresas expositoras, venta de trufa y la Taberna Fitruf.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/fitruf-prohibe-a-los-expositores-ofrecer-degustaciones-de-productos-con-aroma",
-   "end": "2026-12-07",
-   "time": "10:00"
-  },
-  {
-   "id": "feria-monografica-de-la-trufa-negra-de-sarrion-fitruf-2026-12-05",
-   "title": "Feria Monográfica de la Trufa Negra de Sarrión (Fitruf)",
-   "date": "2026-12-05",
-   "place": "Sarrión",
-   "zona": "provincia",
-   "cat": "Ferias",
-   "desc": "XXV edición de la feria de la trufa negra con expositores y piezas de excelente calidad.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/la-gran-merma-de-la-cosecha-de-trufa-eleva-el-precio-en-fitruf-hasta-los-1500-euros-el-kilo",
-   "end": "2026-12-07"
-  },
-  {
    "id": "belen-de-san-pedro-2026-12-05",
    "title": "Belén de San Pedro",
    "date": "2026-12-05",
@@ -86,6 +61,30 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-belen-de-san-pedro-roza-los-cien-metros-cuadrados-en-su-veinticinco-aniversario",
    "end": "2027-01-06"
+  },
+  {
+   "id": "sainetes-de-los-hermanos-alvarez-quintero-2026-12-08",
+   "title": "Sainetes de los hermanos Álvarez Quintero",
+   "date": "2026-12-08",
+   "place": "Torre del Compte",
+   "zona": "provincia",
+   "cat": "Teatro",
+   "desc": "Representación de dos sainetes cómicos breves, 'Ganas de reñir' y 'Sangre gorda', a cargo de los actores Jorge Bert y Ester Blanco.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/comedia-costumbrista-en-el-matarrana-con-jorge-bert-y-ester-blanco",
+   "time": "12:00"
+  },
+  {
+   "id": "inauguracion-de-campusars-2026-12-09",
+   "title": "Inauguración de CampusARS",
+   "date": "2026-12-09",
+   "place": "Jardines del Vicerrectorado de Teruel, Campus de Teruel",
+   "zona": "ciudad",
+   "cat": "Arte",
+   "desc": "Inauguración de una muestra que reúne cinco intervenciones artísticas en el campus de Teruel, realizadas por estudiantes universitarios.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/",
+   "time": "12:00"
   },
   {
    "id": "cuentacuentos-en-el-matarrana-2026-12-09",
@@ -107,6 +106,18 @@
    "zona": "ciudad",
    "cat": "Charlas",
    "desc": "Encuentro con David Trueba y David Lozano. Actividad gratuita con inscripción previa en fundacionibercaja.es.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:00"
+  },
+  {
+   "id": "vamos-a-contar-mentiras-david-trueba-y-david-lozano-2026-12-10",
+   "title": "Vamos a contar mentiras: David Trueba y David Lozano",
+   "date": "2026-12-10",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Charla del ciclo 'Seguimos Aquí' con David Trueba y David Lozano sobre el arte de la ficción y la mentira. Entrada gratuita previa inscripción.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:00"
@@ -148,6 +159,19 @@
    "time": "19:30"
   },
   {
+   "id": "winter-motorland-2026-2026-12-12",
+   "title": "Winter Motorland 2026",
+   "date": "2026-12-12",
+   "place": "Circuito de Karting de Motorland Aragón, Alcañiz",
+   "zona": "provincia",
+   "cat": "Deporte",
+   "desc": "Festival de motor de fin de temporada con pruebas de velocidad, drift, karting de competición, exhibición de Freestyle MX y zona de simuladores.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/deportes/alcaniz-acoge-de-nuevo-el-winter-motorland-festival-del-motor-con-espectaculos",
+   "end": "2026-12-13",
+   "time": "09:00"
+  },
+  {
    "id": "berrea-trail-race-2026-12-12",
    "title": "Berrea Trail Race",
    "date": "2026-12-12",
@@ -171,12 +195,12 @@
   },
   {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
+   "title": "Concierto solidario Burearte: Nos vemos en la plaza 2026",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Actuación benéfica del grupo Burearte en favor de la AECC Teruel.",
+   "desc": "Concierto benéfico a favor de la Asociación Española Contra el Cáncer (AECC) de Teruel.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -188,7 +212,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Montaje de Rualanga Teatro protagonizado por Ana Ruiz y Alex Gadea, con dirección de Ernesto Caballero. Entradas desde 18 € + gg.",
+   "desc": "Montaje teatral de la compañía Rualanga Teatro con autoría de Alex Gadea, dirección de Ernesto Caballero y reparto de Ana Ruiz y Alex Gadea. Entradas desde 18 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -218,12 +242,12 @@
   },
   {
    "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad",
+   "title": "Aladina y la Banda Maravillosa – Concierto de Navidad",
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto navideño familiar de la Banda Santa Cecilia. Dos pases (17:00 y 19:00 h). Entradas benéficas a 5 € a favor de Aesmowi.",
+   "desc": "Concierto benéfico familiar en dos sesiones (17:00 y 19:00 h) destinado a la Asociación Española Síndrome de Mowat-Wilson. Entradas: 5 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -239,6 +263,17 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
    "end": "2027-01-05"
+  },
+  {
+   "id": "pista-de-patinaje-sobre-hielo-sintetico-2026-12-22",
+   "title": "Pista de patinaje sobre hielo sintético",
+   "date": "2026-12-22",
+   "place": "La Glorieta, Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Apertura de la pista de patinaje sintética instalada por el Servicio de Juventud municipal, con acceso libre y funcionamiento en horario de tarde.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/la-pista-de-patinaje-regresa-a-la-glorieta-de-teruel-desde-el-22-de-diciembre-con-acceso-gratuito-y-horarios-de-tarde/"
   },
   {
    "id": "6-edicion-de-la-san-silvestrail-2026-12-26",
@@ -297,13 +332,25 @@
    "time": "17:30"
   },
   {
+   "id": "presentacion-del-disco-de-sergio-medina-2027-01-09",
+   "title": "Presentación del disco de Sergio Medina",
+   "date": "2027-01-09",
+   "place": "Espacio Escénico de Andorra, Andorra",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Concierto de estreno en directo de 'Cuando vuelvan los cometas', nuevo álbum de rock y blues americano de Sergio Medina con músicos invitados.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/sergio-medina-prepara-la-presentacion-en-andorra-de-su-nuevo-trabajo-en-solitario",
+   "time": "18:00"
+  },
+  {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto: «Más vale solo que ciento volando Revolution»",
+   "title": "Edu Soto: Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Show de humor e improvisación a cargo de Edu Soto. Entradas por 20 € + GG.",
+   "desc": "Espectáculo de humor e improvisación en directo de Edu Soto. Entradas a partir de 20 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
