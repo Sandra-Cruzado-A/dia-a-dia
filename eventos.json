@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -63,25 +63,13 @@
    "end": "2027-01-06"
   },
   {
-   "id": "sainetes-de-los-hermanos-alvarez-quintero-2026-12-08",
-   "title": "Sainetes de los hermanos Álvarez Quintero",
-   "date": "2026-12-08",
-   "place": "Torre del Compte",
-   "zona": "provincia",
-   "cat": "Teatro",
-   "desc": "Representación de dos sainetes cómicos breves, 'Ganas de reñir' y 'Sangre gorda', a cargo de los actores Jorge Bert y Ester Blanco.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/comedia-costumbrista-en-el-matarrana-con-jorge-bert-y-ester-blanco",
-   "time": "12:00"
-  },
-  {
    "id": "inauguracion-de-campusars-2026-12-09",
    "title": "Inauguración de CampusARS",
    "date": "2026-12-09",
-   "place": "Jardines del Vicerrectorado de Teruel, Campus de Teruel",
+   "place": "Jardines del Vicerrectorado, Campus de Teruel",
    "zona": "ciudad",
    "cat": "Arte",
-   "desc": "Inauguración de una muestra que reúne cinco intervenciones artísticas en el campus de Teruel, realizadas por estudiantes universitarios.",
+   "desc": "Muestra que reúne cinco intervenciones artísticas creadas por estudiantes universitarios en el campus de Teruel.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/",
    "time": "12:00"
@@ -97,6 +85,18 @@
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/cuentacuentos-en-la-fresneda-la-portellada-mazaleon-y-valjunquera-los-dias-9-y-11-de-diciembre/",
    "end": "2026-12-11"
+  },
+  {
+   "id": "conferencia-arte-reparador-de-santiago-martinez-2026-12-10",
+   "title": "Conferencia «Arte reparador» de Santiago Martínez",
+   "date": "2026-12-10",
+   "place": "Salón de actos del Museo de Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Conferencia a propósito de la obra de Kathe Kollwitz y Doris Salcedo sobre la vocación sanadora del arte. Entrada libre y gratuita.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/la-vocacion-sanadora-del-arte-a-proposito-de-kathe-kollwitz-y-doris-salcedo",
+   "time": "18:30"
   },
   {
    "id": "ciclo-seguimos-aqui-vamos-a-contar-mentiras-2026-12-10",
@@ -117,7 +117,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Charlas",
-   "desc": "Charla del ciclo 'Seguimos Aquí' con David Trueba y David Lozano sobre el arte de la ficción y la mentira. Entrada gratuita previa inscripción.",
+   "desc": "Conversación sobre el arte de la ficción y la mentira dentro del ciclo Seguimos Aquí. Gratuito con inscripción previa.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:00"
@@ -195,14 +195,14 @@
   },
   {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte: Nos vemos en la plaza 2026",
+   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto benéfico a favor de la Asociación Española Contra el Cáncer (AECC) de Teruel.",
+   "desc": "Espectáculo de música de raíz, tradicional, baile y fiesta con voces y bailarines turolenses a favor de la AECC Teruel.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
+   "url": "https://teatromarin.es/eventos/concierto-solidario-burearte-nos-vemos-en-la-plaza-2026",
    "time": "19:30"
   },
   {
@@ -212,7 +212,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Montaje teatral de la compañía Rualanga Teatro con autoría de Alex Gadea, dirección de Ernesto Caballero y reparto de Ana Ruiz y Alex Gadea. Entradas desde 18 €.",
+   "desc": "Obra de Rualanga Teatro con dirección de Ernesto Caballero y reparto compuesto por Ana Ruiz y Alex Gadea. Entradas desde 18 € + gg.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -247,7 +247,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto benéfico familiar en dos sesiones (17:00 y 19:00 h) destinado a la Asociación Española Síndrome de Mowat-Wilson. Entradas: 5 €.",
+   "desc": "Concierto de Navidad solidario con sesiones a las 17:00 h y 19:00 h a beneficio de la Asociación Española Síndrome de Mowat-Wilson (5 €).",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -344,13 +344,25 @@
    "time": "18:00"
   },
   {
+   "id": "presentacion-de-sergio-medina-cuando-vuelvan-los-cometas-2027-01-09",
+   "title": "Presentación de Sergio Medina: «Cuando vuelvan los cometas»",
+   "date": "2027-01-09",
+   "place": "Espacio Escénico de Andorra",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Concierto de presentación del nuevo trabajo discográfico del músico andorrano Sergio Medina, con diez temas de rock y blues americano.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/sergio-medina-prepara-la-presentacion-en-andorra-de-su-nuevo-trabajo-en-solitario",
+   "time": "18:00"
+  },
+  {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
    "title": "Edu Soto: Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor e improvisación en directo de Edu Soto. Entradas a partir de 20 € más gastos.",
+   "desc": "Espectáculo de humor improvisado en directo protagonizado por Edu Soto. Entradas por 20 € + gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
