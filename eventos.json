@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -63,18 +63,6 @@
    "end": "2027-01-06"
   },
   {
-   "id": "inauguracion-de-campusars-2026-12-09",
-   "title": "Inauguración de CampusARS",
-   "date": "2026-12-09",
-   "place": "Jardines del Vicerrectorado, Campus de Teruel",
-   "zona": "ciudad",
-   "cat": "Arte",
-   "desc": "Muestra que reúne cinco intervenciones artísticas creadas por estudiantes universitarios en el campus de Teruel.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/",
-   "time": "12:00"
-  },
-  {
    "id": "cuentacuentos-en-el-matarrana-2026-12-09",
    "title": "Cuentacuentos en el Matarraña",
    "date": "2026-12-09",
@@ -94,6 +82,18 @@
    "zona": "ciudad",
    "cat": "Charlas",
    "desc": "Conferencia a propósito de la obra de Kathe Kollwitz y Doris Salcedo sobre la vocación sanadora del arte. Entrada libre y gratuita.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/la-vocacion-sanadora-del-arte-a-proposito-de-kathe-kollwitz-y-doris-salcedo",
+   "time": "18:30"
+  },
+  {
+   "id": "conferencia-arte-reparador-kathe-kollwitz-y-doris-salcedo-2026-12-10",
+   "title": "Conferencia: Arte reparador (Kathe Kollwitz y Doris Salcedo)",
+   "date": "2026-12-10",
+   "place": "Salón de actos del Museo de Teruel, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Conferencia a cargo de Santiago Martínez Fernández sobre la función sanadora del arte a través de las obras de Kathe Kollwitz y Doris Salcedo. Entrada libre.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/la-vocacion-sanadora-del-arte-a-proposito-de-kathe-kollwitz-y-doris-salcedo",
    "time": "18:30"
@@ -123,6 +123,18 @@
    "time": "19:00"
   },
   {
+   "id": "ciclo-seguimos-aqui-david-trueba-y-david-lozano-2026-12-10",
+   "title": "Ciclo Seguimos Aquí: David Trueba y David Lozano",
+   "date": "2026-12-10",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Encuentro 'Vamos a contar mentiras' con David Trueba y David Lozano para conversar sobre el arte de la ficción. Gratuito con inscripción previa.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:00"
+  },
+  {
    "id": "ficcion-sonora-el-principito-y-la-navidad-2026-12-10",
    "title": "Ficción sonora «El Principito y la Navidad»",
    "date": "2026-12-10",
@@ -133,6 +145,18 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/mas-de-70-actores-daran-vida-a-una-ficcion-sonora-titulada-el-principito-y-la-navidad",
    "time": "20:00"
+  },
+  {
+   "id": "exposicion-de-dioramas-de-playmobil-2026-12-10",
+   "title": "Exposición de dioramas de Playmobil",
+   "date": "2026-12-10",
+   "place": "Pabellón ferial de Calamocha, Calamocha",
+   "zona": "provincia",
+   "cat": "Arte",
+   "desc": "Exposición de dioramas temáticos de Playmobil situada en la primera planta del pabellón ferial.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/comarcas/todo-listo-en-la-feria-de-calamocha-para-el-parque-infantil-de-navidad",
+   "end": "2027-01-08"
   },
   {
    "id": "gala-50-aniversario-de-amigos-de-la-jota-2026-12-11",
@@ -172,6 +196,18 @@
    "time": "09:00"
   },
   {
+   "id": "gala-de-los-premios-mariano-nipho-2026-12-12",
+   "title": "Gala de los Premios Mariano Nipho",
+   "date": "2026-12-12",
+   "place": "Teatro municipal de Alcañiz, Alcañiz",
+   "zona": "provincia",
+   "cat": "Otros",
+   "desc": "Entrega de distinciones a personas y organizaciones destacadas del Bajo Aragón en educación, artes, cultura, compromiso social y trayectoria.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/bajoaragon/los-premios-mariano-nipho-distinguen-a-cinco-referentes-del-bajo-aragon",
+   "time": "20:00"
+  },
+  {
    "id": "berrea-trail-race-2026-12-12",
    "title": "Berrea Trail Race",
    "date": "2026-12-12",
@@ -181,6 +217,17 @@
    "desc": "Prueba deportiva de carrera de montaña Berrea Trail Race en Orihuela del Tremedal.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/orihuela-del-tremedal-acogera-la-berrea-trail-race-el-proximo-12-de-diciembre/"
+  },
+  {
+   "id": "encuentro-navideno-de-musica-de-banda-2026-12-12",
+   "title": "Encuentro navideño de música de banda",
+   "date": "2026-12-12",
+   "place": "Fuentes de Rubielos",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Encuentro navideño que reúne a los amantes de la música de banda.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/la-musica-de-banda-toma-fuentes-de-rubielos-este-sabado-con-un-encuentro-navideno/"
   },
   {
    "id": "xxi-carrera-solidaria-por-la-discapacidad-2026-12-13",
@@ -194,15 +241,27 @@
    "url": "https://ecodeteruel.tv/la-xxi-carrera-solidaria-por-la-discapacidad-se-celebrara-el-13-de-diciembre-en-teruel/"
   },
   {
+   "id": "cuentacuentos-en-el-matarrana-2026-12-14",
+   "title": "Cuentacuentos en el Matarraña",
+   "date": "2026-12-14",
+   "place": "Fuentespalda, Ráfales, Beceite y Cretas",
+   "zona": "provincia",
+   "cat": "Infantil",
+   "desc": "Sesiones de cuentacuentos infantiles organizadas en varios municipios del Matarraña.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/proximos-cuentacuentos-en-fuentespalda-rafales-beceite-y-cretas-los-dias-14-y-16-de-diciembre/",
+   "end": "2026-12-16"
+  },
+  {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
+   "title": "Concierto solidario Burearte: Nos vemos en la plaza 2026",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Espectáculo de música de raíz, tradicional, baile y fiesta con voces y bailarines turolenses a favor de la AECC Teruel.",
+   "desc": "Concierto benéfico del grupo Burearte en favor de la Asociación Española Contra el Cáncer (AECC) de Teruel.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/eventos/concierto-solidario-burearte-nos-vemos-en-la-plaza-2026",
+   "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
   },
   {
@@ -212,7 +271,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra de Rualanga Teatro con dirección de Ernesto Caballero y reparto compuesto por Ana Ruiz y Alex Gadea. Entradas desde 18 € + gg.",
+   "desc": "Obra teatral de Álex Gadea dirigida por Ernesto Caballero, interpretada por Ana Ruiz y Álex Gadea. Entradas desde 18 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -247,7 +306,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto de Navidad solidario con sesiones a las 17:00 h y 19:00 h a beneficio de la Asociación Española Síndrome de Mowat-Wilson (5 €).",
+   "desc": "Concierto navideño familiar con pases a las 17:00 y 19:00 h, benéfico a favor de la Asociación Española Síndrome de Mowat-Wilson. Entrada 5 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -320,6 +379,18 @@
    "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
   },
   {
+   "id": "parque-infantil-de-navidad-pin-de-calamocha-2026-12-26",
+   "title": "Parque Infantil de Navidad (PIN) de Calamocha",
+   "date": "2026-12-26",
+   "place": "Pabellón ferial de Calamocha, Calamocha",
+   "zona": "provincia",
+   "cat": "Infantil",
+   "desc": "Espacio con hinchables, juegos, talleres, concursos, música, deportes y animación infantil para niños de 2 a 12 años.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/comarcas/todo-listo-en-la-feria-de-calamocha-para-el-parque-infantil-de-navidad",
+   "end": "2026-12-29"
+  },
+  {
    "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
    "title": "Taller familiar con Espiral de Lana",
    "date": "2026-12-28",
@@ -356,13 +427,25 @@
    "time": "18:00"
   },
   {
+   "id": "sergio-medina-en-concierto-cuando-vuelvan-los-cometas-2027-01-09",
+   "title": "Sergio Medina en concierto: Cuando vuelvan los cometas",
+   "date": "2027-01-09",
+   "place": "Espacio Escénico de Andorra, Andorra",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Concierto de presentación del nuevo disco de rock y blues americano de Sergio Medina, acompañado por Richi Martínez y José Luis Arrazona.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/sergio-medina-prepara-la-presentacion-en-andorra-de-su-nuevo-trabajo-en-solitario",
+   "time": "18:00"
+  },
+  {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
    "title": "Edu Soto: Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado en directo protagonizado por Edu Soto. Entradas por 20 € + gastos de gestión.",
+   "desc": "Espectáculo de humor e improvisación protagonizado por Edu Soto. Entradas por 20 € más gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
