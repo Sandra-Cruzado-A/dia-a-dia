@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-12",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -63,18 +63,6 @@
    "end": "2027-01-06"
   },
   {
-   "id": "cuentacuentos-en-el-matarrana-2026-12-09",
-   "title": "Cuentacuentos en el Matarraña",
-   "date": "2026-12-09",
-   "place": "La Fresneda, La Portellada, Mazaleón y Valjunquera",
-   "zona": "provincia",
-   "cat": "Infantil",
-   "desc": "Sesiones de cuentacuentos dirigidas al público infantil en varias localidades de la comarca.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/cuentacuentos-en-la-fresneda-la-portellada-mazaleon-y-valjunquera-los-dias-9-y-11-de-diciembre/",
-   "end": "2026-12-11"
-  },
-  {
    "id": "exposicion-de-dioramas-de-playmobil-2026-12-10",
    "title": "Exposición de dioramas de Playmobil",
    "date": "2026-12-10",
@@ -85,30 +73,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/comarcas/todo-listo-en-la-feria-de-calamocha-para-el-parque-infantil-de-navidad",
    "end": "2027-01-08"
-  },
-  {
-   "id": "gala-50-aniversario-de-amigos-de-la-jota-2026-12-11",
-   "title": "Gala 50 aniversario de Amigos de la Jota",
-   "date": "2026-12-11",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Gala especial de la Agrupación Artística Amigos de la Jota para conmemorar medio siglo de historia y difusión del folclore aragonés.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/teruel/amigos-de-la-jota-celebra-su-50-aniversario-con-una-gala-especial-en-el-teatro-marin",
-   "time": "19:30"
-  },
-  {
-   "id": "coloquio-taurino-en-alcorisa-2026-12-11",
-   "title": "Coloquio taurino en Alcorisa",
-   "date": "2026-12-11",
-   "place": "Centro Valero Lecha, Alcorisa",
-   "zona": "provincia",
-   "cat": "Charlas",
-   "desc": "Charla-coloquio taurino con Imanol Sánchez, Iker Fernández 'El Mene' y David Ramírez 'El Peque', moderada por Sergio Hueso.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/tauromaquia/imanol-sanchez-el-mene-y-el-peque-de-coloquio-en-alcorisa",
-   "time": "19:30"
   },
   {
    "id": "exposicion-colectiva-figura-en-el-espacio-2026-12-11",
@@ -146,6 +110,18 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/teruel/la-magia-de-la-navidad-y-la-solidaridad-se-dan-cita-este-sabado-en-el-xvi-encuentro-de-tradiciones-navidenas",
    "time": "11:00"
+  },
+  {
+   "id": "pamesa-teruel-voleibol-vs-cd-cisneros-alter-2026-12-12",
+   "title": "Pamesa Teruel Voleibol vs CD Cisneros Alter",
+   "date": "2026-12-12",
+   "place": "Pabellón Municipal de Los Planos, Teruel",
+   "zona": "ciudad",
+   "cat": "Deporte",
+   "desc": "Encuentro de la décima jornada de la Superliga Masculina de voleibol, que aúna deporte y solidaridad.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/deportes/amargar-los-gratos-reencuentros",
+   "time": "17:30"
   },
   {
    "id": "gala-de-los-premios-mariano-nipho-2026-12-12",
@@ -204,6 +180,18 @@
    "url": "https://ecodeteruel.tv/la-xxi-carrera-solidaria-por-la-discapacidad-se-celebrara-el-13-de-diciembre-en-teruel/"
   },
   {
+   "id": "presentacion-del-libro-sobre-el-ceramista-emilio-barrero-2026-12-14",
+   "title": "Presentación del libro sobre el ceramista Emilio Barrero",
+   "date": "2026-12-14",
+   "place": "Salón de proyecciones del Edificio de Bellas Artes, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Presentación de la obra de Javier Hernández Gracia con coloquio sobre la trayectoria del artista. Entrada libre hasta completar aforo.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/javier-hernandez-gracia-presenta-su-libro-sobre-el-ceramista-emilio-barroso",
+   "time": "12:30"
+  },
+  {
    "id": "cuentacuentos-en-el-matarrana-2026-12-14",
    "title": "Cuentacuentos en el Matarraña",
    "date": "2026-12-14",
@@ -216,13 +204,25 @@
    "end": "2026-12-16"
   },
   {
+   "id": "presentacion-del-toro-jubillo-con-diego-urdiales-y-david-cas-2026-12-17",
+   "title": "Presentación del Toro Jubillo con Diego Urdiales y David Casas",
+   "date": "2026-12-17",
+   "place": "Auditorio Torre del Salvador, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Charla taurina con el matador Diego Urdiales y el periodista David Casas, junto a sorteos y actuaciones musicales.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/tauromaquia/el-ruedo-presenta-su-toro-jubillo-de-la-mano-del-matador-diego-urdiales-y-el-periodista-david-casas",
+   "time": "19:30"
+  },
+  {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte: \"Nos vemos en la plaza 2026\"",
+   "title": "Concierto solidario Burearte \"Nos vemos en la plaza 2026\"",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto solidario de Burearte en apoyo a la Asociación Española Contra el Cáncer.",
+   "desc": "Concierto benéfico a favor de la Asociación Española Contra el Cáncer (AECC) en Teruel.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -246,7 +246,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra de Alex Gadea dirigida por Ernesto Caballero, con Ana Ruiz y Alex Gadea. Entradas desde 18 € hasta 22 € + gg.",
+   "desc": "Obra de Alex Gadea dirigida por Ernesto Caballero, interpretada por Ana Ruiz y Alex Gadea. Entradas desde 18 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -276,12 +276,12 @@
   },
   {
    "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad",
+   "title": "Aladina y la Banda Maravillosa – Concierto de Navidad",
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Concierto benéfico con sesiones a las 17:00 h y 19:00 h. Entrada a 5 € a beneficio de la Asociación Española Síndrome de Mowat-Wilson.",
+   "cat": "Música",
+   "desc": "Concierto benéfico de Navidad con sesiones a las 17:00 y 19:00 horas a favor del Síndrome de Mowat-Wilson. Entrada: 5 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -432,7 +432,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado a cargo de Edu Soto. Entrada por 20 € + GG.",
+   "desc": "Espectáculo de humor improvisado con el cómico y actor Edu Soto. Entradas por 20 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -447,6 +447,18 @@
    "desc": "Evento deportivo solidario en el circuito turolense que incorpora como novedad la marcha nórdica.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/motorland-aragon-abre-las-inscripciones-de-la-invernal-2027-e-incorpora-la-marcha-nordica-como-novedad/",
+   "end": "2027-01-24"
+  },
+  {
+   "id": "xvi-la-invernal-de-motorland-aragon-2027-01-23",
+   "title": "XVI La Invernal de MotorLand Aragón",
+   "date": "2027-01-23",
+   "place": "MotorLand Aragón, Alcañiz",
+   "zona": "provincia",
+   "cat": "Deporte",
+   "desc": "Cita deportiva solidaria con ciclismo, atletismo, patines, BTT y marcha nórdica a beneficio de la Asociación Querida Gloria.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/deportes/motorland-aragon-abre-las-inscripciones-de-la-invernal-2027",
    "end": "2027-01-24"
   }
  ]
