@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -100,75 +100,6 @@
    "time": "09:00"
   },
   {
-   "id": "xvi-encuentro-de-tradiciones-navidenas-2026-12-12",
-   "title": "XVI Encuentro de Tradiciones Navideñas",
-   "date": "2026-12-12",
-   "place": "Auditorio Torre del Salvador del Centro Cultural San Julián, Teruel",
-   "zona": "ciudad",
-   "cat": "Danza",
-   "desc": "Encuentro solidario con siete agrupaciones culturales y de danza turolenses. Entrada solidaria de 2 euros a beneficio de ATUEM.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/teruel/la-magia-de-la-navidad-y-la-solidaridad-se-dan-cita-este-sabado-en-el-xvi-encuentro-de-tradiciones-navidenas",
-   "time": "11:00"
-  },
-  {
-   "id": "pamesa-teruel-voleibol-vs-cd-cisneros-alter-2026-12-12",
-   "title": "Pamesa Teruel Voleibol vs CD Cisneros Alter",
-   "date": "2026-12-12",
-   "place": "Pabellón Municipal de Los Planos, Teruel",
-   "zona": "ciudad",
-   "cat": "Deporte",
-   "desc": "Encuentro de la décima jornada de la Superliga Masculina de voleibol, que aúna deporte y solidaridad.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/deportes/amargar-los-gratos-reencuentros",
-   "time": "17:30"
-  },
-  {
-   "id": "gala-de-los-premios-mariano-nipho-2026-12-12",
-   "title": "Gala de los Premios Mariano Nipho",
-   "date": "2026-12-12",
-   "place": "Teatro municipal de Alcañiz, Alcañiz",
-   "zona": "provincia",
-   "cat": "Otros",
-   "desc": "Entrega de distinciones a personas y organizaciones destacadas del Bajo Aragón en educación, artes, cultura, compromiso social y trayectoria.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/bajoaragon/los-premios-mariano-nipho-distinguen-a-cinco-referentes-del-bajo-aragon",
-   "time": "20:00"
-  },
-  {
-   "id": "berrea-trail-race-2026-12-12",
-   "title": "Berrea Trail Race",
-   "date": "2026-12-12",
-   "place": "Orihuela del Tremedal",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Prueba deportiva de carrera de montaña Berrea Trail Race en Orihuela del Tremedal.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/orihuela-del-tremedal-acogera-la-berrea-trail-race-el-proximo-12-de-diciembre/"
-  },
-  {
-   "id": "encuentro-navideno-de-musica-de-banda-2026-12-12",
-   "title": "Encuentro navideño de música de banda",
-   "date": "2026-12-12",
-   "place": "Fuentes de Rubielos",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Encuentro navideño que reúne a los amantes de la música de banda.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-musica-de-banda-toma-fuentes-de-rubielos-este-sabado-con-un-encuentro-navideno/"
-  },
-  {
-   "id": "encuentro-navideno-de-bandas-de-musica-2026-12-12",
-   "title": "Encuentro navideño de bandas de música",
-   "date": "2026-12-12",
-   "place": "Fuentes de Rubielos",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Encuentro de música de banda con motivo de las fiestas navideñas.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-musica-de-banda-toma-fuentes-de-rubielos-este-sabado-con-un-encuentro-navideno/"
-  },
-  {
    "id": "xxi-carrera-solidaria-por-la-discapacidad-2026-12-13",
    "title": "XXI Carrera Solidaria por la Discapacidad",
    "date": "2026-12-13",
@@ -192,6 +123,18 @@
    "time": "12:30"
   },
   {
+   "id": "presentacion-del-libro-emilio-barrero-soto-ceramista-plastic-2026-12-14",
+   "title": "Presentación del libro «Emilio Barrero Soto. Ceramista, plástica y poética»",
+   "date": "2026-12-14",
+   "place": "Salón de proyecciones del Edificio de Bellas Artes, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Presentación del libro y coloquio a cargo del autor e investigador Javier Hernández Gracia sobre la obra del ceramista Emilio Barrero. Entrada libre.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/javier-hernandez-gracia-presenta-su-libro-sobre-el-ceramista-emilio-barroso",
+   "time": "12:30"
+  },
+  {
    "id": "cuentacuentos-en-el-matarrana-2026-12-14",
    "title": "Cuentacuentos en el Matarraña",
    "date": "2026-12-14",
@@ -202,6 +145,17 @@
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/proximos-cuentacuentos-en-fuentespalda-rafales-beceite-y-cretas-los-dias-14-y-16-de-diciembre/",
    "end": "2026-12-16"
+  },
+  {
+   "id": "jornada-de-prevencion-de-incendios-forestales-2026-12-14",
+   "title": "Jornada de prevención de incendios forestales",
+   "date": "2026-12-14",
+   "place": "Alcorisa",
+   "zona": "provincia",
+   "cat": "Charlas",
+   "desc": "Jornada sobre prevención de desastres naturales e incendios forestales, organizada por el Parque Cultural del Maestrazgo.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/alcorisa-acogera-una-jornada-dedicada-a-la-prevencion-de-incendios-forestales/"
   },
   {
    "id": "presentacion-del-toro-jubillo-con-diego-urdiales-y-david-cas-2026-12-17",
@@ -217,12 +171,12 @@
   },
   {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte \"Nos vemos en la plaza 2026\"",
+   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto benéfico a favor de la Asociación Española Contra el Cáncer (AECC) en Teruel.",
+   "desc": "Concierto navideño y solidario a beneficio de la Asociación Española Contra el Cáncer (AECC) Teruel.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -246,7 +200,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra de Alex Gadea dirigida por Ernesto Caballero, interpretada por Ana Ruiz y Alex Gadea. Entradas desde 18 € más gastos.",
+   "desc": "Obra teatral de Rualanga Teatro protagonizada por Ana Ruiz y Alex Gadea, bajo la dirección de Ernesto Caballero. Entradas entre 18 € y 22 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -285,6 +239,29 @@
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
+  },
+  {
+   "id": "concierto-de-navidad-aladina-y-la-banda-maravillosa-2026-12-20",
+   "title": "Concierto de Navidad «Aladina y la Banda Maravillosa»",
+   "date": "2026-12-20",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Concierto benéfico de Navidad destinado a la Asociación Española Síndrome de Mowat-Wilson, con funciones a las 17:00 y a las 19:00 h. Entrada: 5 €.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "17:00"
+  },
+  {
+   "id": "llegada-de-la-luz-de-la-paz-de-belen-2026-12-20",
+   "title": "Llegada de la Luz de la Paz de Belén",
+   "date": "2026-12-20",
+   "place": "Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Llegada a la capital turolense de la tradicional Luz de la Paz de Belén.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/la-luz-de-la-paz-de-belen-llegara-a-teruel-el-proximo-domingo-20-de-diciembre/"
   },
   {
    "id": "colonias-de-navidad-de-fundacion-ibercaja-2026-12-22",
@@ -432,7 +409,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado con el cómico y actor Edu Soto. Entradas por 20 € más gastos.",
+   "desc": "Espectáculo de humor e improvisación de Edu Soto. Entradas por 20 € más gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
