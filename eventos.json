@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-15",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -87,54 +87,6 @@
    "end": "2026-12-22"
   },
   {
-   "id": "winter-motorland-2026-2026-12-12",
-   "title": "Winter Motorland 2026",
-   "date": "2026-12-12",
-   "place": "Circuito de Karting de Motorland Aragón, Alcañiz",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Festival de motor de fin de temporada con pruebas de velocidad, drift, karting de competición, exhibición de Freestyle MX y zona de simuladores.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/deportes/alcaniz-acoge-de-nuevo-el-winter-motorland-festival-del-motor-con-espectaculos",
-   "end": "2026-12-13",
-   "time": "09:00"
-  },
-  {
-   "id": "xxi-carrera-solidaria-por-la-discapacidad-2026-12-13",
-   "title": "XXI Carrera Solidaria por la Discapacidad",
-   "date": "2026-12-13",
-   "place": "Teruel",
-   "zona": "ciudad",
-   "cat": "Deporte",
-   "desc": "Vigésimo primera edición de la carrera popular y solidaria por la discapacidad celebrada en la capital turolense.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-xxi-carrera-solidaria-por-la-discapacidad-se-celebrara-el-13-de-diciembre-en-teruel/"
-  },
-  {
-   "id": "presentacion-del-libro-sobre-el-ceramista-emilio-barrero-2026-12-14",
-   "title": "Presentación del libro sobre el ceramista Emilio Barrero",
-   "date": "2026-12-14",
-   "place": "Salón de proyecciones del Edificio de Bellas Artes, Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Presentación de la obra de Javier Hernández Gracia con coloquio sobre la trayectoria del artista. Entrada libre hasta completar aforo.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/javier-hernandez-gracia-presenta-su-libro-sobre-el-ceramista-emilio-barroso",
-   "time": "12:30"
-  },
-  {
-   "id": "presentacion-del-libro-emilio-barrero-soto-ceramista-plastic-2026-12-14",
-   "title": "Presentación del libro «Emilio Barrero Soto. Ceramista, plástica y poética»",
-   "date": "2026-12-14",
-   "place": "Salón de proyecciones del Edificio de Bellas Artes, Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Presentación del libro y coloquio a cargo del autor e investigador Javier Hernández Gracia sobre la obra del ceramista Emilio Barrero. Entrada libre.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/javier-hernandez-gracia-presenta-su-libro-sobre-el-ceramista-emilio-barroso",
-   "time": "12:30"
-  },
-  {
    "id": "cuentacuentos-en-el-matarrana-2026-12-14",
    "title": "Cuentacuentos en el Matarraña",
    "date": "2026-12-14",
@@ -147,15 +99,16 @@
    "end": "2026-12-16"
   },
   {
-   "id": "jornada-de-prevencion-de-incendios-forestales-2026-12-14",
-   "title": "Jornada de prevención de incendios forestales",
-   "date": "2026-12-14",
-   "place": "Alcorisa",
-   "zona": "provincia",
+   "id": "presentacion-del-libro-memorial-de-gaspar-sanchez-munoz-2026-12-17",
+   "title": "Presentación del 'Libro memorial de Gaspar Sánchez Muñoz'",
+   "date": "2026-12-17",
+   "place": "Casino de Teruel",
+   "zona": "ciudad",
    "cat": "Charlas",
-   "desc": "Jornada sobre prevención de desastres naturales e incendios forestales, organizada por el Parque Cultural del Maestrazgo.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/alcorisa-acogera-una-jornada-dedicada-a-la-prevencion-de-incendios-forestales/"
+   "desc": "Presentación del nuevo libro de investigación del IET editado por Fernando López Rajadel sobre la historia de la familia Sánchez Muñoz a través de manuscritos inéditos.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-iet-recupera-la-historia-de-la-familia-sanchez-munoz-a-traves-de-manuscritos-ineditos",
+   "time": "19:00"
   },
   {
    "id": "presentacion-del-toro-jubillo-con-diego-urdiales-y-david-cas-2026-12-17",
@@ -353,6 +306,17 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
    "time": "17:30"
+  },
+  {
+   "id": "taller-navideno-para-ninos-2026-12-29",
+   "title": "Taller navideño para niños",
+   "date": "2026-12-29",
+   "place": "Peñarroya",
+   "zona": "provincia",
+   "cat": "Infantil",
+   "desc": "Taller navideño dirigido al público infantil en la localidad de Peñarroya.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/taller-navideno-para-ninos-en-penarroya-el-29-de-diciembre/"
   },
   {
    "id": "presentacion-del-disco-de-sergio-medina-2027-01-09",
