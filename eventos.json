@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -99,6 +99,18 @@
    "end": "2026-12-16"
   },
   {
+   "id": "jornada-open-space-sam-melendez-y-gloria-de-las-heras-2026-12-16",
+   "title": "Jornada Open Space: Sam Meléndez y Gloria de las Heras",
+   "date": "2026-12-16",
+   "place": "Aula 2.8 del Edificio de Bellas Artes, Teruel",
+   "zona": "ciudad",
+   "cat": "Arte",
+   "desc": "Muestra artística y lectura poética de Sam Meléndez y Gloria de las Heras en las MicroResidencias Artísticas Aula 2.8. Acto abierto al público.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/sammelendez-y-gloria-de-las-heras-exponen-su-trabajo-artistico",
+   "time": "12:00"
+  },
+  {
    "id": "presentacion-del-libro-memorial-de-gaspar-sanchez-munoz-2026-12-17",
    "title": "Presentación del 'Libro memorial de Gaspar Sánchez Muñoz'",
    "date": "2026-12-17",
@@ -108,6 +120,18 @@
    "desc": "Presentación del nuevo libro de investigación del IET editado por Fernando López Rajadel sobre la historia de la familia Sánchez Muñoz a través de manuscritos inéditos.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-iet-recupera-la-historia-de-la-familia-sanchez-munoz-a-traves-de-manuscritos-ineditos",
+   "time": "19:00"
+  },
+  {
+   "id": "presentacion-del-numero-20-de-la-revista-cabiria-2026-12-17",
+   "title": "Presentación del número 20 de la revista Cabiria",
+   "date": "2026-12-17",
+   "place": "Sala Maravillas (Cine Maravillas), Teruel",
+   "zona": "ciudad",
+   "cat": "Cine",
+   "desc": "Presentación del número 20 de la revista turolense Cabiria, centrado en la música de cine, seguida de la proyección del documental «¿Qué cojones es un hombre?» de Nacho Rubio.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/la-revista-cabiria-celebra-la-publicacion-de-su-numero-20-con-un-especial-sobre-la-musica-de-cine",
    "time": "19:00"
   },
   {
@@ -129,7 +153,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto navideño y solidario a beneficio de la Asociación Española Contra el Cáncer (AECC) Teruel.",
+   "desc": "Concierto benéfico del grupo BureArte a favor de la Asociación Española Contra el Cáncer (AECC).",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -145,6 +169,30 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/deportes/regresa-el-prestigioso-torneo-navideno-de-gudar-javalambre",
    "end": "2026-12-20"
+  },
+  {
+   "id": "mercadillo-solidario-navideno-2026-12-18",
+   "title": "Mercadillo solidario navideño",
+   "date": "2026-12-18",
+   "place": "Plaza de San Juan, Teruel",
+   "zona": "ciudad",
+   "cat": "Ferias",
+   "desc": "Mercadillo navideño con fines solidarios instalado en la céntrica plaza turolense como parte de la campaña navideña municipal.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia",
+   "end": "2026-12-20"
+  },
+  {
+   "id": "xvii-encuentro-de-bandas-de-la-comarca-del-matarrana-2026-12-19",
+   "title": "XVII Encuentro de Bandas de la Comarca del Matarraña",
+   "date": "2026-12-19",
+   "place": "Polideportivo municipal, Beceite",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Concierto comarcal que reúne a la AM Peñarbés, la AM Francisco Turull de Cretas y la AM Banda Comarcal San Antón, con interpretaciones individuales y conjuntas.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/tres-bandas-de-musica-del-matarrana-celebraran-un-encuentro-en-beceite",
+   "time": "17:30"
   },
   {
    "id": "un-viaje-sin-retorno-2026-12-19",
@@ -171,6 +219,18 @@
    "time": "20:00"
   },
   {
+   "id": "obra-de-teatro-un-viaje-sin-retorno-2026-12-19",
+   "title": "Obra de teatro «Un viaje sin retorno»",
+   "date": "2026-12-19",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Teatro",
+   "desc": "Comedia dramática de Alex Gadea, dirigida por Ernesto Caballero y protagonizada por Ana Ruiz y Alex Gadea (Rualanga Teatro). Entradas desde 18 €.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "20:00"
+  },
+  {
    "id": "17-trobada-de-bandes-de-la-comarca-del-matarrana-2026-12-19",
    "title": "17ª Trobada de bandes de la Comarca del Matarraña",
    "date": "2026-12-19",
@@ -183,12 +243,12 @@
   },
   {
    "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "Aladina y la Banda Maravillosa – Concierto de Navidad",
+   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad",
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto benéfico de Navidad con sesiones a las 17:00 y 19:00 horas a favor del Síndrome de Mowat-Wilson. Entrada: 5 €.",
+   "desc": "Concierto navideño familiar benéfico a favor de la Asociación Española Síndrome de Mowat-Wilson. Sesiones a las 17:00 y a las 19:00 h. Entrada: 5 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -217,6 +277,18 @@
    "url": "https://ecodeteruel.tv/la-luz-de-la-paz-de-belen-llegara-a-teruel-el-proximo-domingo-20-de-diciembre/"
   },
   {
+   "id": "concierto-de-navidad-de-la-agrupacion-laudistica-gaspar-sanz-2026-12-21",
+   "title": "Concierto de Navidad de la Agrupación Laudística Gaspar Sanz",
+   "date": "2026-12-21",
+   "place": "Auditorio Torre El Salvador, Centro Sociocultural San Julián, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "49.ª edición del tradicional concierto navideño de la agrupación laudística turolense, con un variado repertorio de 17 composiciones clásicas y populares.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/gaspar-sanz-vuelve-a-poner-banda-sonora-a-la-navidad-turolense-con-su-tradicional-concierto",
+   "time": "19:30"
+  },
+  {
    "id": "colonias-de-navidad-de-fundacion-ibercaja-2026-12-22",
    "title": "Colonias de Navidad de Fundación Ibercaja",
    "date": "2026-12-22",
@@ -238,6 +310,18 @@
    "desc": "Apertura de la pista de patinaje sintética instalada por el Servicio de Juventud municipal, con acceso libre y funcionamiento en horario de tarde.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/la-pista-de-patinaje-regresa-a-la-glorieta-de-teruel-desde-el-22-de-diciembre-con-acceso-gratuito-y-horarios-de-tarde/"
+  },
+  {
+   "id": "pista-de-hielo-sintetico-de-navidad-2026-12-22",
+   "title": "Pista de hielo sintético de Navidad",
+   "date": "2026-12-22",
+   "place": "Plaza de San Juan, Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Instalación de patinaje sobre pista de hielo sintético para el público familiar, abierta en horario de tarde durante la temporada navideña.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia",
+   "end": "2027-01-06"
   },
   {
    "id": "6-edicion-de-la-san-silvestrail-2026-12-26",
@@ -319,6 +403,17 @@
    "url": "https://ecodeteruel.tv/taller-navideno-para-ninos-en-penarroya-el-29-de-diciembre/"
   },
   {
+   "id": "cabalgata-de-reyes-magos-2027-01-05",
+   "title": "Cabalgata de Reyes Magos",
+   "date": "2027-01-05",
+   "place": "Plaza del Seminario, Teruel",
+   "zona": "ciudad",
+   "cat": "Fiestas",
+   "desc": "Tradicional cabalgata con la llegada de los Reyes Magos a la plaza del Seminario a través del ascensor del barrio del Carmen.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia"
+  },
+  {
    "id": "presentacion-del-disco-de-sergio-medina-2027-01-09",
    "title": "Presentación del disco de Sergio Medina",
    "date": "2027-01-09",
@@ -368,12 +463,12 @@
   },
   {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto - Más vale solo que ciento volando Revolution",
+   "title": "Edu Soto: «Más vale solo que ciento volando Revolution»",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor e improvisación de Edu Soto. Entradas por 20 € más gastos de gestión.",
+   "desc": "Espectáculo de humor e improvisación a cargo del cómico Edu Soto. Entradas por 20 € + gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -401,6 +496,18 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/deportes/motorland-aragon-abre-las-inscripciones-de-la-invernal-2027",
    "end": "2027-01-24"
+  },
+  {
+   "id": "homenaje-a-mecano-2027-02-13",
+   "title": "Homenaje a Mecano",
+   "date": "2027-02-13",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Concierto tributo a Mecano repasando los grandes éxitos del mítico grupo español. Entradas desde 28 € hasta 37 € + gastos de gestión.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "17:00"
   }
  ]
 }
