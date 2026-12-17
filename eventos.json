@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -87,30 +87,6 @@
    "end": "2026-12-22"
   },
   {
-   "id": "cuentacuentos-en-el-matarrana-2026-12-14",
-   "title": "Cuentacuentos en el Matarraña",
-   "date": "2026-12-14",
-   "place": "Fuentespalda, Ráfales, Beceite y Cretas",
-   "zona": "provincia",
-   "cat": "Infantil",
-   "desc": "Sesiones de cuentacuentos infantiles organizadas en varios municipios del Matarraña.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/proximos-cuentacuentos-en-fuentespalda-rafales-beceite-y-cretas-los-dias-14-y-16-de-diciembre/",
-   "end": "2026-12-16"
-  },
-  {
-   "id": "jornada-open-space-sam-melendez-y-gloria-de-las-heras-2026-12-16",
-   "title": "Jornada Open Space: Sam Meléndez y Gloria de las Heras",
-   "date": "2026-12-16",
-   "place": "Aula 2.8 del Edificio de Bellas Artes, Teruel",
-   "zona": "ciudad",
-   "cat": "Arte",
-   "desc": "Muestra artística y lectura poética de Sam Meléndez y Gloria de las Heras en las MicroResidencias Artísticas Aula 2.8. Acto abierto al público.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/sammelendez-y-gloria-de-las-heras-exponen-su-trabajo-artistico",
-   "time": "12:00"
-  },
-  {
    "id": "presentacion-del-libro-memorial-de-gaspar-sanchez-munoz-2026-12-17",
    "title": "Presentación del 'Libro memorial de Gaspar Sánchez Muñoz'",
    "date": "2026-12-17",
@@ -147,15 +123,28 @@
    "time": "19:30"
   },
   {
+   "id": "mercadillo-solidario-navideno-2026-12-18",
+   "title": "Mercadillo Solidario Navideño",
+   "date": "2026-12-18",
+   "place": "Plaza de San Juan, Teruel",
+   "zona": "ciudad",
+   "cat": "Ferias",
+   "desc": "Espacio solidario con la participación de 19 entidades sociales turolenses que ofrecen adornos navideños y productos artesanales. Abierto de 17:00 a 20:00 h.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/la-navidad-mas-solidaria-se-instala-en-la-plaza-de-san-juan-de-teruel",
+   "end": "2026-12-20",
+   "time": "17:00"
+  },
+  {
    "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte «Nos vemos en la plaza 2026»",
+   "title": "Concierto solidario Burearte \"Nos vemos en la plaza 2026\"",
    "date": "2026-12-18",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto benéfico del grupo BureArte a favor de la Asociación Española Contra el Cáncer (AECC).",
+   "desc": "Espectáculo musical y de danza tradicional y de raíz a cargo del grupo BureArte, a beneficio de la Asociación Española Contra el Cáncer.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
+   "url": "https://teatromarin.es/eventos/concierto-solidario-burearte-nos-vemos-en-la-plaza-2026",
    "time": "19:30"
   },
   {
@@ -171,16 +160,17 @@
    "end": "2026-12-20"
   },
   {
-   "id": "mercadillo-solidario-navideno-2026-12-18",
-   "title": "Mercadillo solidario navideño",
-   "date": "2026-12-18",
-   "place": "Plaza de San Juan, Teruel",
-   "zona": "ciudad",
-   "cat": "Ferias",
-   "desc": "Mercadillo navideño con fines solidarios instalado en la céntrica plaza turolense como parte de la campaña navideña municipal.",
+   "id": "alcaniz-iberico-2026-12-19",
+   "title": "Alcañiz Ibérico",
+   "date": "2026-12-19",
+   "place": "Centro Íberos en Aragón (Ciba), Alcañiz",
+   "zona": "provincia",
+   "cat": "Charlas",
+   "desc": "Jornadas divulgativas para conocer la vida cotidiana de los íberos a través de charlas sobre costumbres domésticas, gastronomía, vestimenta y forja.",
    "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia",
-   "end": "2026-12-20"
+   "url": "https://www.diariodeteruel.es/bajoaragon/alcaniz-se-adentra-en-la-vida-cotidiana-de-los-iberos-para-dinamizar-el-ciba",
+   "end": "2026-12-20",
+   "time": "11:00"
   },
   {
    "id": "xvii-encuentro-de-bandas-de-la-comarca-del-matarrana-2026-12-19",
@@ -201,7 +191,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra teatral de Rualanga Teatro protagonizada por Ana Ruiz y Alex Gadea, bajo la dirección de Ernesto Caballero. Entradas entre 18 € y 22 €.",
+   "desc": "Obra de Rualanga Teatro interpretada por Alex Gadea y Ana Ruiz sobre los cómicos ambulantes de los años 50. Entradas desde 18 €.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -247,10 +237,10 @@
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Concierto navideño familiar benéfico a favor de la Asociación Española Síndrome de Mowat-Wilson. Sesiones a las 17:00 y a las 19:00 h. Entrada: 5 €.",
+   "cat": "Infantil",
+   "desc": "Concierto familiar navideño de la Banda de Música Santa Cecilia de Teruel a beneficio de AESMOWI. Sesiones a las 17:00 y 19:00 h. Entrada: 5 €.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
+   "url": "https://teatromarin.es/eventos/aladina-y-la-banda-maravillosa-concierto-de-navidad",
    "time": "17:00"
   },
   {
@@ -283,7 +273,7 @@
    "place": "Auditorio Torre El Salvador, Centro Sociocultural San Julián, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "49.ª edición del tradicional concierto navideño de la agrupación laudística turolense, con un variado repertorio de 17 composiciones clásicas y populares.",
+   "desc": "Tradicional concierto navideño que alcanza su 49.ª edición, con un programa de 17 obras que abarcan ópera, zarzuela, bandas sonoras y jotas.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/gaspar-sanz-vuelve-a-poner-banda-sonora-a-la-navidad-turolense-con-su-tradicional-concierto",
    "time": "19:30"
@@ -463,12 +453,12 @@
   },
   {
    "id": "edu-soto-mas-vale-solo-que-ciento-volando-revolution-2027-01-09",
-   "title": "Edu Soto: «Más vale solo que ciento volando Revolution»",
+   "title": "Edu Soto - Más vale solo que ciento volando Revolution",
    "date": "2027-01-09",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor e improvisación a cargo del cómico Edu Soto. Entradas por 20 € + gastos de gestión.",
+   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas a 20 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -504,7 +494,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a Mecano repasando los grandes éxitos del mítico grupo español. Entradas desde 28 € hasta 37 € + gastos de gestión.",
+   "desc": "Concierto tributo a Mecano a cargo de su banda homenaje oficial en gira por España. Entradas de 28 € a 37 € + gg.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
