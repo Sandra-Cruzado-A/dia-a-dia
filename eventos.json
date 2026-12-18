@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17",
+ "updatedAt": "2026-12-18",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -85,42 +85,6 @@
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/la-asociacion-de-acuarelistas-de-teruel-expone-la-muestra-colectiva-figura-en-el-espacio-hasta-el-22-de-diciembre/",
    "end": "2026-12-22"
-  },
-  {
-   "id": "presentacion-del-libro-memorial-de-gaspar-sanchez-munoz-2026-12-17",
-   "title": "Presentación del 'Libro memorial de Gaspar Sánchez Muñoz'",
-   "date": "2026-12-17",
-   "place": "Casino de Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Presentación del nuevo libro de investigación del IET editado por Fernando López Rajadel sobre la historia de la familia Sánchez Muñoz a través de manuscritos inéditos.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/el-iet-recupera-la-historia-de-la-familia-sanchez-munoz-a-traves-de-manuscritos-ineditos",
-   "time": "19:00"
-  },
-  {
-   "id": "presentacion-del-numero-20-de-la-revista-cabiria-2026-12-17",
-   "title": "Presentación del número 20 de la revista Cabiria",
-   "date": "2026-12-17",
-   "place": "Sala Maravillas (Cine Maravillas), Teruel",
-   "zona": "ciudad",
-   "cat": "Cine",
-   "desc": "Presentación del número 20 de la revista turolense Cabiria, centrado en la música de cine, seguida de la proyección del documental «¿Qué cojones es un hombre?» de Nacho Rubio.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/la-revista-cabiria-celebra-la-publicacion-de-su-numero-20-con-un-especial-sobre-la-musica-de-cine",
-   "time": "19:00"
-  },
-  {
-   "id": "presentacion-del-toro-jubillo-con-diego-urdiales-y-david-cas-2026-12-17",
-   "title": "Presentación del Toro Jubillo con Diego Urdiales y David Casas",
-   "date": "2026-12-17",
-   "place": "Auditorio Torre del Salvador, Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Charla taurina con el matador Diego Urdiales y el periodista David Casas, junto a sorteos y actuaciones musicales.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/tauromaquia/el-ruedo-presenta-su-toro-jubillo-de-la-mano-del-matador-diego-urdiales-y-el-periodista-david-casas",
-   "time": "19:30"
   },
   {
    "id": "mercadillo-solidario-navideno-2026-12-18",
