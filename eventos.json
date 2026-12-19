@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-19",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -24,19 +24,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/vacios-de-silenciola-naturaleza-modela-completa-y-a-veces-destruye-el-arte-humano",
    "end": "2027-01-31"
-  },
-  {
-   "id": "exposicion-cielos-de-alabastro-de-oscar-blanch-2026-12-04",
-   "title": "Exposición 'Cielos de alabastro' de Óscar Blanch",
-   "date": "2026-12-04",
-   "place": "Sala Municipal de Exposiciones de Alcañiz",
-   "zona": "provincia",
-   "cat": "Arte",
-   "desc": "Exposición itinerante de pintura sobre alabastro creada por el artista Óscar Blanch.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/la-exposicion-cielos-de-alabastro-de-oscar-blanch-cierra-su-itinerancia-en-alcaniz",
-   "end": "2026-12-18",
-   "time": "19:00"
   },
   {
    "id": "exposicion-temporal-vacios-de-silencio-teruel-natura-de-rica-2026-12-04",
@@ -100,18 +87,6 @@
    "time": "17:00"
   },
   {
-   "id": "concierto-solidario-burearte-nos-vemos-en-la-plaza-2026-2026-12-18",
-   "title": "Concierto solidario Burearte \"Nos vemos en la plaza 2026\"",
-   "date": "2026-12-18",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Espectáculo musical y de danza tradicional y de raíz a cargo del grupo BureArte, a beneficio de la Asociación Española Contra el Cáncer.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/eventos/concierto-solidario-burearte-nos-vemos-en-la-plaza-2026",
-   "time": "19:30"
-  },
-  {
    "id": "xvii-torneo-de-navidad-u15-de-baloncesto-2026-12-18",
    "title": "XVII Torneo de Navidad U15 de Baloncesto",
    "date": "2026-12-18",
@@ -137,6 +112,43 @@
    "time": "11:00"
   },
   {
+   "id": "exhibicion-de-navidad-de-ritmica-teruel-2026-12-19",
+   "title": "Exhibición de Navidad de Rítmica Teruel",
+   "date": "2026-12-19",
+   "place": "Pabellón Polideportivo Los Planos, Teruel",
+   "zona": "ciudad",
+   "cat": "Deporte",
+   "desc": "Tradicional exhibición y encuentro navideño que reúne a deportistas de todas las edades del Club y Escuela de Rítmica de Teruel.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/deportes/los-planos-acoge-manana-el-encuentro-de-los-equipos-del-club-y-escuela-ritmica-teruel",
+   "time": "11:00"
+  },
+  {
+   "id": "mercadillo-solidario-navideno-2026-12-19",
+   "title": "Mercadillo Solidario Navideño",
+   "date": "2026-12-19",
+   "place": "Plaza de San Juan, Teruel",
+   "zona": "ciudad",
+   "cat": "Ferias",
+   "desc": "Novena edición del mercadillo solidario que reúne a 19 entidades turolenses para dar visibilidad a su labor social.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/",
+   "end": "2026-12-20",
+   "time": "11:00"
+  },
+  {
+   "id": "videomapping-la-memoria-de-nuestra-historia-2026-12-19",
+   "title": "Videomapping 'La memoria de nuestra historia'",
+   "date": "2026-12-19",
+   "place": "Catedral de Santa María de Mediavilla, Teruel",
+   "zona": "ciudad",
+   "cat": "Arte",
+   "desc": "Proyección de videomapping de 15 minutos sobre el retablo mayor con cuatro pases (13:30, 13:50, 18:30 y 18:50). Entrada gratuita con invitación.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/la-memoria-de-nuestra-historia-el-relato-del-gabriel-yoli-sobre-el-retablo-de-la-catedral",
+   "time": "13:30"
+  },
+  {
    "id": "xvii-encuentro-de-bandas-de-la-comarca-del-matarrana-2026-12-19",
    "title": "XVII Encuentro de Bandas de la Comarca del Matarraña",
    "date": "2026-12-19",
@@ -155,7 +167,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Obra de Rualanga Teatro interpretada por Alex Gadea y Ana Ruiz sobre los cómicos ambulantes de los años 50. Entradas desde 18 €.",
+   "desc": "Obra de Alex Gadea con dirección de Ernesto Caballero e interpretada por Ana Ruiz y Alex Gadea. Entradas entre 18 y 22 euros más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -196,15 +208,27 @@
    "url": "https://ecodeteruel.tv/la-17a-trobada-de-bandes-de-la-comarca-del-matarrana-se-celebrara-el-proximo-19-de-diciembre/"
   },
   {
+   "id": "xvii-torneo-de-baloncesto-de-navidad-gudar-javalambre-2026-12-19",
+   "title": "XVII Torneo de Baloncesto de Navidad Gúdar-Javalambre",
+   "date": "2026-12-19",
+   "place": "Mora de Rubielos, Rubielos de Mora, Alcalá de la Selva, Manzanera y Sarrión",
+   "zona": "provincia",
+   "cat": "Deporte",
+   "desc": "Fases eliminatorias y finales del torneo nacional de baloncesto sub-15 masculino y femenino con destacadas canteras.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/deportes/zaragoza-y-valencia-marcan-el-ritmo-inicial-en-gudar-javalambre",
+   "end": "2026-12-20"
+  },
+  {
    "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad",
+   "title": "Aladina y la Banda Maravillosa - Concierto de Navidad",
    "date": "2026-12-20",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Concierto familiar navideño de la Banda de Música Santa Cecilia de Teruel a beneficio de AESMOWI. Sesiones a las 17:00 y 19:00 h. Entrada: 5 €.",
+   "cat": "Música",
+   "desc": "Cuento musical navideño a cargo de la Banda Santa Cecilia de Teruel con dos sesiones (17:00 y 19:00 h). Entrada benéfica a 5 €.",
    "source": "Teatro Marín",
-   "url": "https://teatromarin.es/eventos/aladina-y-la-banda-maravillosa-concierto-de-navidad",
+   "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
   },
   {
@@ -240,6 +264,18 @@
    "desc": "Tradicional concierto navideño que alcanza su 49.ª edición, con un programa de 17 obras que abarcan ópera, zarzuela, bandas sonoras y jotas.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/gaspar-sanz-vuelve-a-poner-banda-sonora-a-la-navidad-turolense-con-su-tradicional-concierto",
+   "time": "19:30"
+  },
+  {
+   "id": "presentacion-del-libro-joyas-bibliograficas-incunables-2026-12-21",
+   "title": "Presentación del libro 'Joyas Bibliográficas incunables'",
+   "date": "2026-12-21",
+   "place": "Claustro del Obispado de Teruel, Teruel",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Presentación del estudio de Inmaculada Gómez editado por el IET sobre 64 textos incunables conservados en la diócesis.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-instituto-de-estudios-turolenses-presenta-su-catalogo-de-incunables",
    "time": "19:30"
   },
   {
@@ -334,6 +370,18 @@
    "end": "2026-12-29"
   },
   {
+   "id": "concierto-una-navidad-de-cine-2026-12-27",
+   "title": "Concierto 'Una Navidad de Cine'",
+   "date": "2026-12-27",
+   "place": "Cine-Teatro, Mora de Rubielos",
+   "zona": "provincia",
+   "cat": "Música",
+   "desc": "Concierto benéfico de la Banda de Música Santa Cecilia de Mora de Rubielos a beneficio de ALCER Teruel.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/la-banda-de-musica-de-mora-de-rubielos-lleva-una-navidad-de-cine-al-cine-teatro-a-beneficio-de-alcer-teruel/",
+   "time": "18:30"
+  },
+  {
    "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
    "title": "Taller familiar con Espiral de Lana",
    "date": "2026-12-28",
@@ -346,6 +394,17 @@
    "time": "17:30"
   },
   {
+   "id": "apertura-de-la-via-ferrata-fuente-del-cabrito-2026-12-28",
+   "title": "Apertura de la Vía Ferrata Fuente del Cabrito",
+   "date": "2026-12-28",
+   "place": "Área recreativa Fuente del Cabrito, Camarena de la Sierra",
+   "zona": "provincia",
+   "cat": "Deporte",
+   "desc": "Inauguración de la nueva vía ferrata equipada de 260 metros, desnivel de 105 metros y dificultad moderada K3.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/comarcas/la-comarca-gudar-javalambre-estrenara-tres-vias-ferratas-tras-invertir-140000-euros"
+  },
+  {
    "id": "taller-navideno-para-ninos-2026-12-29",
    "title": "Taller navideño para niños",
    "date": "2026-12-29",
@@ -355,6 +414,18 @@
    "desc": "Taller navideño dirigido al público infantil en la localidad de Peñarroya.",
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/taller-navideno-para-ninos-en-penarroya-el-29-de-diciembre/"
+  },
+  {
+   "id": "concierto-de-la-orquesta-de-saxofones-de-teruel-2026-12-30",
+   "title": "Concierto de la Orquesta de Saxofones de Teruel",
+   "date": "2026-12-30",
+   "place": "Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Concierto solidario de pop-rock de los 2000 ofrecido por la Orquesta de Saxofones de Teruel, dirigida por Marta Toledo.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/la-orquesta-de-saxofones-de-teruel-despide-el-ano-con-un-concierto-solidario-de-pop-rock-de-los-2000/",
+   "time": "19:00"
   },
   {
    "id": "cabalgata-de-reyes-magos-2027-01-05",
@@ -422,7 +493,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas a 20 € + GG.",
+   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas a 20 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -458,7 +529,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a Mecano a cargo de su banda homenaje oficial en gira por España. Entradas de 28 € a 37 € + gg.",
+   "desc": "Concierto tributo a Mecano en gira por España. Entradas desde 28 € a 37 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
