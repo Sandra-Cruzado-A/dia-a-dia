@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -112,18 +112,6 @@
    "time": "11:00"
   },
   {
-   "id": "exhibicion-de-navidad-de-ritmica-teruel-2026-12-19",
-   "title": "Exhibición de Navidad de Rítmica Teruel",
-   "date": "2026-12-19",
-   "place": "Pabellón Polideportivo Los Planos, Teruel",
-   "zona": "ciudad",
-   "cat": "Deporte",
-   "desc": "Tradicional exhibición y encuentro navideño que reúne a deportistas de todas las edades del Club y Escuela de Rítmica de Teruel.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/deportes/los-planos-acoge-manana-el-encuentro-de-los-equipos-del-club-y-escuela-ritmica-teruel",
-   "time": "11:00"
-  },
-  {
    "id": "mercadillo-solidario-navideno-2026-12-19",
    "title": "Mercadillo Solidario Navideño",
    "date": "2026-12-19",
@@ -135,77 +123,6 @@
    "url": "https://www.diariodeteruel.es/",
    "end": "2026-12-20",
    "time": "11:00"
-  },
-  {
-   "id": "videomapping-la-memoria-de-nuestra-historia-2026-12-19",
-   "title": "Videomapping 'La memoria de nuestra historia'",
-   "date": "2026-12-19",
-   "place": "Catedral de Santa María de Mediavilla, Teruel",
-   "zona": "ciudad",
-   "cat": "Arte",
-   "desc": "Proyección de videomapping de 15 minutos sobre el retablo mayor con cuatro pases (13:30, 13:50, 18:30 y 18:50). Entrada gratuita con invitación.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/la-memoria-de-nuestra-historia-el-relato-del-gabriel-yoli-sobre-el-retablo-de-la-catedral",
-   "time": "13:30"
-  },
-  {
-   "id": "xvii-encuentro-de-bandas-de-la-comarca-del-matarrana-2026-12-19",
-   "title": "XVII Encuentro de Bandas de la Comarca del Matarraña",
-   "date": "2026-12-19",
-   "place": "Polideportivo municipal, Beceite",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Concierto comarcal que reúne a la AM Peñarbés, la AM Francisco Turull de Cretas y la AM Banda Comarcal San Antón, con interpretaciones individuales y conjuntas.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/tres-bandas-de-musica-del-matarrana-celebraran-un-encuentro-en-beceite",
-   "time": "17:30"
-  },
-  {
-   "id": "un-viaje-sin-retorno-2026-12-19",
-   "title": "Un viaje sin retorno",
-   "date": "2026-12-19",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Teatro",
-   "desc": "Obra de Alex Gadea con dirección de Ernesto Caballero e interpretada por Ana Ruiz y Alex Gadea. Entradas entre 18 y 22 euros más gastos.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "20:00"
-  },
-  {
-   "id": "obra-teatral-un-viaje-sin-retorno-2026-12-19",
-   "title": "Obra teatral «Un viaje sin retorno»",
-   "date": "2026-12-19",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Teatro",
-   "desc": "Montaje de Rualanga Teatro protagonizado por Ana Ruiz y Álex Gadea bajo la dirección de Ernesto Caballero. Entradas desde 18 €.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "20:00"
-  },
-  {
-   "id": "obra-de-teatro-un-viaje-sin-retorno-2026-12-19",
-   "title": "Obra de teatro «Un viaje sin retorno»",
-   "date": "2026-12-19",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Teatro",
-   "desc": "Comedia dramática de Alex Gadea, dirigida por Ernesto Caballero y protagonizada por Ana Ruiz y Alex Gadea (Rualanga Teatro). Entradas desde 18 €.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "20:00"
-  },
-  {
-   "id": "17-trobada-de-bandes-de-la-comarca-del-matarrana-2026-12-19",
-   "title": "17ª Trobada de bandes de la Comarca del Matarraña",
-   "date": "2026-12-19",
-   "place": "Comarca del Matarraña",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Encuentro comarcal de bandas de música en el Matarraña.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-17a-trobada-de-bandes-de-la-comarca-del-matarrana-se-celebrara-el-proximo-19-de-diciembre/"
   },
   {
    "id": "xvii-torneo-de-baloncesto-de-navidad-gudar-javalambre-2026-12-19",
@@ -220,16 +137,16 @@
    "end": "2026-12-20"
   },
   {
-   "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "Aladina y la Banda Maravillosa - Concierto de Navidad",
+   "id": "mercadillo-solidario-navideno-2026-12-20",
+   "title": "Mercadillo Solidario Navideño",
    "date": "2026-12-20",
-   "place": "Teatro Marín, Teruel",
+   "place": "Plaza de San Juan, Teruel",
    "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Cuento musical navideño a cargo de la Banda Santa Cecilia de Teruel con dos sesiones (17:00 y 19:00 h). Entrada benéfica a 5 €.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "17:00"
+   "cat": "Ferias",
+   "desc": "Mercadillo solidario navideño con la participación de diversas entidades turolenses para dar visibilidad a su labor social.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/programacion-de-navidad-domingo-20-de-diciembre/",
+   "time": "11:00"
   },
   {
    "id": "concierto-de-navidad-aladina-y-la-banda-maravillosa-2026-12-20",
@@ -242,6 +159,18 @@
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
+  },
+  {
+   "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
+   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad (Segundo pase)",
+   "date": "2026-12-20",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Segundo pase del concierto familiar navideño de la Banda Santa Cecilia a beneficio de la asociación Aesmowi. Entrada: 5 €.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:00"
   },
   {
    "id": "llegada-de-la-luz-de-la-paz-de-belen-2026-12-20",
@@ -270,13 +199,25 @@
    "id": "presentacion-del-libro-joyas-bibliograficas-incunables-2026-12-21",
    "title": "Presentación del libro 'Joyas Bibliográficas incunables'",
    "date": "2026-12-21",
-   "place": "Claustro del Obispado de Teruel, Teruel",
+   "place": "Claustro del Obispado, Teruel",
    "zona": "ciudad",
    "cat": "Charlas",
-   "desc": "Presentación del estudio de Inmaculada Gómez editado por el IET sobre 64 textos incunables conservados en la diócesis.",
+   "desc": "Inmaculada Gómez presenta su estudio de investigación sobre 64 incunables de la Diócesis de Teruel y Albarracín.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-instituto-de-estudios-turolenses-presenta-su-catalogo-de-incunables",
    "time": "19:30"
+  },
+  {
+   "id": "el-canto-de-la-sibila-2026-12-22",
+   "title": "El Canto de la Sibila",
+   "date": "2026-12-22",
+   "place": "Catedral de Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "Propuesta escénica y musical que recupera la tradición del Canto de la Sibila a las puertas de la Navidad.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/",
+   "time": "19:00"
   },
   {
    "id": "colonias-de-navidad-de-fundacion-ibercaja-2026-12-22",
@@ -428,6 +369,18 @@
    "time": "19:00"
   },
   {
+   "id": "concierto-solidario-de-la-orquesta-de-saxofones-de-teruel-2026-12-30",
+   "title": "Concierto solidario de la Orquesta de Saxofones de Teruel",
+   "date": "2026-12-30",
+   "place": "Teruel",
+   "zona": "ciudad",
+   "cat": "Música",
+   "desc": "La Orquesta de Saxofones de Teruel, dirigida por Marta Toledo, despide el año con un recital solidario de pop-rock de los 2000.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/",
+   "time": "19:00"
+  },
+  {
    "id": "cabalgata-de-reyes-magos-2027-01-05",
    "title": "Cabalgata de Reyes Magos",
    "date": "2027-01-05",
@@ -493,7 +446,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entradas a 20 € más gastos.",
+   "desc": "Espectáculo de humor e improvisación protagonizado por Edu Soto. Entrada: 20 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -529,7 +482,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a Mecano en gira por España. Entradas desde 28 € a 37 € más gastos.",
+   "desc": "Concierto tributo a Mecano a cargo de su banda homenaje oficial en gira por España. Entradas desde 28 € a 37 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
