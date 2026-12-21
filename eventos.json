@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -74,116 +74,6 @@
    "end": "2026-12-22"
   },
   {
-   "id": "mercadillo-solidario-navideno-2026-12-18",
-   "title": "Mercadillo Solidario Navideño",
-   "date": "2026-12-18",
-   "place": "Plaza de San Juan, Teruel",
-   "zona": "ciudad",
-   "cat": "Ferias",
-   "desc": "Espacio solidario con la participación de 19 entidades sociales turolenses que ofrecen adornos navideños y productos artesanales. Abierto de 17:00 a 20:00 h.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/teruel/la-navidad-mas-solidaria-se-instala-en-la-plaza-de-san-juan-de-teruel",
-   "end": "2026-12-20",
-   "time": "17:00"
-  },
-  {
-   "id": "xvii-torneo-de-navidad-u15-de-baloncesto-2026-12-18",
-   "title": "XVII Torneo de Navidad U15 de Baloncesto",
-   "date": "2026-12-18",
-   "place": "Mora de Rubielos, Rubielos de Mora, Alcalá de la Selva, Manzanera y Sarrión",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Torneo sub-15 de baloncesto que reúne a 28 equipos masculinos y femeninos de prestigiosas canteras españolas.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/deportes/regresa-el-prestigioso-torneo-navideno-de-gudar-javalambre",
-   "end": "2026-12-20"
-  },
-  {
-   "id": "alcaniz-iberico-2026-12-19",
-   "title": "Alcañiz Ibérico",
-   "date": "2026-12-19",
-   "place": "Centro Íberos en Aragón (Ciba), Alcañiz",
-   "zona": "provincia",
-   "cat": "Charlas",
-   "desc": "Jornadas divulgativas para conocer la vida cotidiana de los íberos a través de charlas sobre costumbres domésticas, gastronomía, vestimenta y forja.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/bajoaragon/alcaniz-se-adentra-en-la-vida-cotidiana-de-los-iberos-para-dinamizar-el-ciba",
-   "end": "2026-12-20",
-   "time": "11:00"
-  },
-  {
-   "id": "mercadillo-solidario-navideno-2026-12-19",
-   "title": "Mercadillo Solidario Navideño",
-   "date": "2026-12-19",
-   "place": "Plaza de San Juan, Teruel",
-   "zona": "ciudad",
-   "cat": "Ferias",
-   "desc": "Novena edición del mercadillo solidario que reúne a 19 entidades turolenses para dar visibilidad a su labor social.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/",
-   "end": "2026-12-20",
-   "time": "11:00"
-  },
-  {
-   "id": "xvii-torneo-de-baloncesto-de-navidad-gudar-javalambre-2026-12-19",
-   "title": "XVII Torneo de Baloncesto de Navidad Gúdar-Javalambre",
-   "date": "2026-12-19",
-   "place": "Mora de Rubielos, Rubielos de Mora, Alcalá de la Selva, Manzanera y Sarrión",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Fases eliminatorias y finales del torneo nacional de baloncesto sub-15 masculino y femenino con destacadas canteras.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/deportes/zaragoza-y-valencia-marcan-el-ritmo-inicial-en-gudar-javalambre",
-   "end": "2026-12-20"
-  },
-  {
-   "id": "mercadillo-solidario-navideno-2026-12-20",
-   "title": "Mercadillo Solidario Navideño",
-   "date": "2026-12-20",
-   "place": "Plaza de San Juan, Teruel",
-   "zona": "ciudad",
-   "cat": "Ferias",
-   "desc": "Mercadillo solidario navideño con la participación de diversas entidades turolenses para dar visibilidad a su labor social.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/programacion-de-navidad-domingo-20-de-diciembre/",
-   "time": "11:00"
-  },
-  {
-   "id": "concierto-de-navidad-aladina-y-la-banda-maravillosa-2026-12-20",
-   "title": "Concierto de Navidad «Aladina y la Banda Maravillosa»",
-   "date": "2026-12-20",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Concierto benéfico de Navidad destinado a la Asociación Española Síndrome de Mowat-Wilson, con funciones a las 17:00 y a las 19:00 h. Entrada: 5 €.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "17:00"
-  },
-  {
-   "id": "aladina-y-la-banda-maravillosa-concierto-de-navidad-2026-12-20",
-   "title": "«Aladina y la Banda Maravillosa» – Concierto de Navidad (Segundo pase)",
-   "date": "2026-12-20",
-   "place": "Teatro Marín, Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Segundo pase del concierto familiar navideño de la Banda Santa Cecilia a beneficio de la asociación Aesmowi. Entrada: 5 €.",
-   "source": "Teatro Marín",
-   "url": "https://teatromarin.es/programacion/",
-   "time": "19:00"
-  },
-  {
-   "id": "llegada-de-la-luz-de-la-paz-de-belen-2026-12-20",
-   "title": "Llegada de la Luz de la Paz de Belén",
-   "date": "2026-12-20",
-   "place": "Teruel",
-   "zona": "ciudad",
-   "cat": "Otros",
-   "desc": "Llegada a la capital turolense de la tradicional Luz de la Paz de Belén.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-luz-de-la-paz-de-belen-llegara-a-teruel-el-proximo-domingo-20-de-diciembre/"
-  },
-  {
    "id": "concierto-de-navidad-de-la-agrupacion-laudistica-gaspar-sanz-2026-12-21",
    "title": "Concierto de Navidad de la Agrupación Laudística Gaspar Sanz",
    "date": "2026-12-21",
@@ -208,15 +98,27 @@
    "time": "19:30"
   },
   {
+   "id": "presentacion-de-joyas-bibliograficas-incunables-2026-12-21",
+   "title": "Presentación de 'Joyas Bibliográficas incunables'",
+   "date": "2026-12-21",
+   "place": "Claustro del Obispado",
+   "zona": "ciudad",
+   "cat": "Charlas",
+   "desc": "Inmaculada Gómez presenta su ensayo de investigación sobre 65 documentos incunables y de gran valor patrimonial de la diócesis.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-instituto-de-estudios-turolenses-presenta-su-catalogo-de-incunables",
+   "time": "19:30"
+  },
+  {
    "id": "el-canto-de-la-sibila-2026-12-22",
    "title": "El Canto de la Sibila",
    "date": "2026-12-22",
    "place": "Catedral de Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Propuesta escénica y musical que recupera la tradición del Canto de la Sibila a las puertas de la Navidad.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/",
+   "desc": "Propuesta escénica que revive una tradición litúrgica medieval con música de Máximo Saz, guion de Luis Arturo Giménez y dirección de Antonio Laguna.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-canto-de-la-sibila-resonara-en-la-catedral-de-teruel-el-22-de-diciembre",
    "time": "19:00"
   },
   {
