@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-22",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -72,42 +72,6 @@
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/la-asociacion-de-acuarelistas-de-teruel-expone-la-muestra-colectiva-figura-en-el-espacio-hasta-el-22-de-diciembre/",
    "end": "2026-12-22"
-  },
-  {
-   "id": "concierto-de-navidad-de-la-agrupacion-laudistica-gaspar-sanz-2026-12-21",
-   "title": "Concierto de Navidad de la Agrupación Laudística Gaspar Sanz",
-   "date": "2026-12-21",
-   "place": "Auditorio Torre El Salvador, Centro Sociocultural San Julián, Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Tradicional concierto navideño que alcanza su 49.ª edición, con un programa de 17 obras que abarcan ópera, zarzuela, bandas sonoras y jotas.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/gaspar-sanz-vuelve-a-poner-banda-sonora-a-la-navidad-turolense-con-su-tradicional-concierto",
-   "time": "19:30"
-  },
-  {
-   "id": "presentacion-del-libro-joyas-bibliograficas-incunables-2026-12-21",
-   "title": "Presentación del libro 'Joyas Bibliográficas incunables'",
-   "date": "2026-12-21",
-   "place": "Claustro del Obispado, Teruel",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Inmaculada Gómez presenta su estudio de investigación sobre 64 incunables de la Diócesis de Teruel y Albarracín.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/el-instituto-de-estudios-turolenses-presenta-su-catalogo-de-incunables",
-   "time": "19:30"
-  },
-  {
-   "id": "presentacion-de-joyas-bibliograficas-incunables-2026-12-21",
-   "title": "Presentación de 'Joyas Bibliográficas incunables'",
-   "date": "2026-12-21",
-   "place": "Claustro del Obispado",
-   "zona": "ciudad",
-   "cat": "Charlas",
-   "desc": "Inmaculada Gómez presenta su ensayo de investigación sobre 65 documentos incunables y de gran valor patrimonial de la diócesis.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/el-instituto-de-estudios-turolenses-presenta-su-catalogo-de-incunables",
-   "time": "19:30"
   },
   {
    "id": "el-canto-de-la-sibila-2026-12-22",
