@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -62,30 +62,6 @@
    "end": "2027-01-08"
   },
   {
-   "id": "exposicion-colectiva-figura-en-el-espacio-2026-12-11",
-   "title": "Exposición colectiva «Figura en el espacio»",
-   "date": "2026-12-11",
-   "place": "Sala de Exposiciones del Centro Social «Ciudad de Teruel», Teruel",
-   "zona": "ciudad",
-   "cat": "Arte",
-   "desc": "Muestra colectiva de acuarelas a cargo de la Asociación de Acuarelistas de Teruel.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-asociacion-de-acuarelistas-de-teruel-expone-la-muestra-colectiva-figura-en-el-espacio-hasta-el-22-de-diciembre/",
-   "end": "2026-12-22"
-  },
-  {
-   "id": "el-canto-de-la-sibila-2026-12-22",
-   "title": "El Canto de la Sibila",
-   "date": "2026-12-22",
-   "place": "Catedral de Teruel",
-   "zona": "ciudad",
-   "cat": "Música",
-   "desc": "Propuesta escénica que revive una tradición litúrgica medieval con música de Máximo Saz, guion de Luis Arturo Giménez y dirección de Antonio Laguna.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/el-canto-de-la-sibila-resonara-en-la-catedral-de-teruel-el-22-de-diciembre",
-   "time": "19:00"
-  },
-  {
    "id": "colonias-de-navidad-de-fundacion-ibercaja-2026-12-22",
    "title": "Colonias de Navidad de Fundación Ibercaja",
    "date": "2026-12-22",
@@ -96,17 +72,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
    "end": "2027-01-05"
-  },
-  {
-   "id": "pista-de-patinaje-sobre-hielo-sintetico-2026-12-22",
-   "title": "Pista de patinaje sobre hielo sintético",
-   "date": "2026-12-22",
-   "place": "La Glorieta, Teruel",
-   "zona": "ciudad",
-   "cat": "Otros",
-   "desc": "Apertura de la pista de patinaje sintética instalada por el Servicio de Juventud municipal, con acceso libre y funcionamiento en horario de tarde.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-pista-de-patinaje-regresa-a-la-glorieta-de-teruel-desde-el-22-de-diciembre-con-acceso-gratuito-y-horarios-de-tarde/"
   },
   {
    "id": "pista-de-hielo-sintetico-de-navidad-2026-12-22",
