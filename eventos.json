@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -84,50 +84,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia",
    "end": "2027-01-06"
-  },
-  {
-   "id": "6-edicion-de-la-san-silvestrail-2026-12-26",
-   "title": "6ª edición de la San SilvesTrail",
-   "date": "2026-12-26",
-   "place": "Monroyo",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Sexta edición de la prueba deportiva de montaña San SilvesTrail en la localidad de Monroyo.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/monroyo-celebrara-la-6a-edicion-de-la-san-silvestrail-el-proximo-26-de-diciembre/"
-  },
-  {
-   "id": "mago-tinin-por-que-no-volver-a-ser-nino-2026-12-26",
-   "title": "Mago Tinín: ¿Por qué no volver a ser niño?",
-   "date": "2026-12-26",
-   "place": "Auditorio de San Julián, Teruel",
-   "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Espectáculo de magia familiar protagonizado por el Mago Tinín dentro del programa navideño de Fundación Ibercaja.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
-  },
-  {
-   "id": "6-san-silvestrail-de-monroyo-2026-12-26",
-   "title": "6ª San SilvesTrail de Monroyo",
-   "date": "2026-12-26",
-   "place": "Monroyo",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Sexta edición de la carrera popular San SilvesTrail en Monroyo.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/monroyo-celebrara-la-6a-edicion-de-la-san-silvestrail-el-proximo-26-de-diciembre/"
-  },
-  {
-   "id": "magia-por-que-no-volver-a-ser-nino-con-mago-tinin-2026-12-26",
-   "title": "Magia: «¿Por qué no volver a ser niño?» con Mago Tinín",
-   "date": "2026-12-26",
-   "place": "Auditorio de San Julián, Teruel",
-   "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Espectáculo de magia para el público familiar a cargo del Mago Tinín, dentro de la programación navideña de Fundación Ibercaja.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad"
   },
   {
    "id": "parque-infantil-de-navidad-pin-de-calamocha-2026-12-26",
