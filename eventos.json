@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -96,18 +96,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/comarcas/todo-listo-en-la-feria-de-calamocha-para-el-parque-infantil-de-navidad",
    "end": "2026-12-29"
-  },
-  {
-   "id": "concierto-una-navidad-de-cine-2026-12-27",
-   "title": "Concierto 'Una Navidad de Cine'",
-   "date": "2026-12-27",
-   "place": "Cine-Teatro, Mora de Rubielos",
-   "zona": "provincia",
-   "cat": "Música",
-   "desc": "Concierto benéfico de la Banda de Música Santa Cecilia de Mora de Rubielos a beneficio de ALCER Teruel.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/la-banda-de-musica-de-mora-de-rubielos-lleva-una-navidad-de-cine-al-cine-teatro-a-beneficio-de-alcer-teruel/",
-   "time": "18:30"
   },
   {
    "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
