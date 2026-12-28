@@ -7,9 +7,8 @@ import com.getcapacitor.BridgeActivity;
 public class MainActivity extends BridgeActivity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
-        // Conecta la app con los widgets, el micrófono rápido, lo que se comparte y la galería
+        // Conecta la app con los widgets y lo que se comparte
         registerPlugin(WidgetBridge.class);
-        registerPlugin(GaleriaBridge.class);
         super.onCreate(savedInstanceState);
         if (savedInstanceState == null) LaunchStore.capture(getIntent());
     }

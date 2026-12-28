@@ -70,7 +70,6 @@ public class HoyWidget extends AppWidgetProvider {
         v.setTextViewText(R.id.w_agenda, agenda);
         v.setTextViewText(R.id.w_money, money);
         v.setOnClickPendingIntent(R.id.w_root, WidgetUtil.open(context, null, 10));
-        v.setOnClickPendingIntent(R.id.w_mic, WidgetUtil.open(context, "dictar", 11));
         manager.updateAppWidget(id, v);
     }
 }

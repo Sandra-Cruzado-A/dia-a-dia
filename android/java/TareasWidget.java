@@ -42,7 +42,6 @@ public class TareasWidget extends AppWidgetProvider {
         v.setTextViewText(R.id.w_ttitle, title);
         v.setTextViewText(R.id.w_tlist, sb.length() > 0 ? sb.toString() : (t == null ? "Abre la app para ponerlo al día" : "Nada pendiente"));
         v.setOnClickPendingIntent(R.id.w_root, WidgetUtil.open(ctx, "tareas", 31));
-        v.setOnClickPendingIntent(R.id.w_tmic, WidgetUtil.open(ctx, "dictar", 32));
         m.updateAppWidget(id, v);
     }
 }
