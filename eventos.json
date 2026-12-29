@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -98,27 +98,16 @@
    "end": "2026-12-29"
   },
   {
-   "id": "taller-familiar-con-espiral-de-lana-2026-12-28",
-   "title": "Taller familiar con Espiral de Lana",
-   "date": "2026-12-28",
-   "place": "Fundación Ibercaja Teruel",
-   "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Taller creativo para aprender técnicas de lana y costura en familia (17:30 a 19:30 h). Precio base de 20 € previa inscripción.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/cultura/ibercaja-propone-magia-teatro-y-radioficcion-para-esta-navidad",
-   "time": "17:30"
-  },
-  {
-   "id": "apertura-de-la-via-ferrata-fuente-del-cabrito-2026-12-28",
-   "title": "Apertura de la Vía Ferrata Fuente del Cabrito",
-   "date": "2026-12-28",
-   "place": "Área recreativa Fuente del Cabrito, Camarena de la Sierra",
+   "id": "charla-informativa-sobre-la-planta-de-biometano-2026-12-29",
+   "title": "Charla informativa sobre la planta de biometano",
+   "date": "2026-12-29",
+   "place": "Salón de plenos del Ayuntamiento, Fuentes Claras",
    "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Inauguración de la nueva vía ferrata equipada de 260 metros, desnivel de 105 metros y dificultad moderada K3.",
+   "cat": "Charlas",
+   "desc": "Charla vecinal convocada por Stop Biogás Jiloca para analizar las claves y riesgos de la macroplanta proyectada.",
    "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/la-comarca-gudar-javalambre-estrenara-tres-vias-ferratas-tras-invertir-140000-euros"
+   "url": "https://www.diariodeteruel.es/comarcas/stop-biogas-jiloca-da-una-charla-en-fuentes-claras-sobre-la-planta-prevista-en-el-pueblo",
+   "time": "18:00"
   },
   {
    "id": "taller-navideno-para-ninos-2026-12-29",
@@ -154,6 +143,54 @@
    "source": "Eco de Teruel",
    "url": "https://ecodeteruel.tv/",
    "time": "19:00"
+  },
+  {
+   "id": "nochevieja-en-obon-2026-12-31",
+   "title": "Nochevieja en Obón",
+   "date": "2026-12-31",
+   "place": "Obón",
+   "zona": "provincia",
+   "cat": "Fiestas",
+   "desc": "Celebración de fin de año con carrera San Silvestre, brindis, campanadas 2027, teleclub y bingo.",
+   "source": "irdeocio.es",
+   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
+   "time": "18:30"
+  },
+  {
+   "id": "vermout-popular-tapas-y-guinote-2027-01-01",
+   "title": "Vermout Popular & Tapas y Guiñote",
+   "date": "2027-01-01",
+   "place": "Plaza, Obón",
+   "zona": "provincia",
+   "cat": "Fiestas",
+   "desc": "Celebración de Año Nuevo con vermut y tapas a las 12:30 h y torneo de guiñote a partir de las 17:00 h.",
+   "source": "irdeocio.es",
+   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
+   "time": "12:30"
+  },
+  {
+   "id": "feria-artesana-en-el-jardin-de-najarin-2027-01-02",
+   "title": "Feria artesana en el Jardín de Najarín",
+   "date": "2027-01-02",
+   "place": "El Jardín de Najarín (calle Hartzenbusch 7), Teruel",
+   "zona": "ciudad",
+   "cat": "Ferias",
+   "desc": "Muestra mensual de artesanía con puestos variados y actividades culturales durante la jornada.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-jardin-de-najarin-impulsa-una-feria-artesana-cada-primer-sabado-de-mes",
+   "time": "11:00"
+  },
+  {
+   "id": "cocido-popular-2027-01-02",
+   "title": "Cocido Popular",
+   "date": "2027-01-02",
+   "place": "Plaza, Obón",
+   "zona": "provincia",
+   "cat": "Fiestas",
+   "desc": "Comida popular con cocido, bebida y postre preparado por Dani Martín de Los Duendes. Precio: 8 €.",
+   "source": "irdeocio.es",
+   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
+   "time": "14:00"
   },
   {
    "id": "cabalgata-de-reyes-magos-2027-01-05",
@@ -221,9 +258,45 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor e improvisación protagonizado por Edu Soto. Entrada: 20 € + GG.",
+   "desc": "Espectáculo de humor improvisado protagonizado por Edu Soto. Entrada: 20 € + GG.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
+   "time": "20:00"
+  },
+  {
+   "id": "7-feria-de-la-trufa-negra-de-secano-2027-01-23",
+   "title": "7ª Feria de la Trufa Negra de Secano",
+   "date": "2027-01-23",
+   "place": "Torre de las Arcas",
+   "zona": "provincia",
+   "cat": "Ferias",
+   "desc": "Feria gastronómica dedicada a la trufa negra de secano.",
+   "source": "irdeocio.es",
+   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
+   "time": "10:00"
+  },
+  {
+   "id": "el-ultimo-sueno-de-goya-2027-01-23",
+   "title": "El último sueño de Goya",
+   "date": "2027-01-23",
+   "place": "Teatro Marín, Teruel",
+   "zona": "ciudad",
+   "cat": "Teatro",
+   "desc": "Representación teatral en el Teatro Marín. Actividad gratuita previa reserva de invitación.",
+   "source": "Teatro Marín",
+   "url": "https://teatromarin.es/programacion/",
+   "time": "19:30"
+  },
+  {
+   "id": "don-quijote-en-los-infiernos-2027-01-23",
+   "title": "Don Quijote en los Infiernos",
+   "date": "2027-01-23",
+   "place": "Palacio de Exposiciones, Rubielos de Mora",
+   "zona": "provincia",
+   "cat": "Teatro",
+   "desc": "Obra de Áriba Teatro que inaugura el ciclo Primavera Teatral. Entradas a 6 € (5 € pensionistas o abonados).",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
    "time": "20:00"
   },
   {
@@ -251,16 +324,41 @@
    "end": "2027-01-24"
   },
   {
+   "id": "global-game-jam-teruel-2027-01-29",
+   "title": "Global Game Jam Teruel",
+   "date": "2027-01-29",
+   "place": "Edificio de Bellas Artes, Campus de Teruel",
+   "zona": "ciudad",
+   "cat": "Otros",
+   "desc": "Rally de desarrollo donde creadores y programadores compiten por diseñar un videojuego en 48 horas.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/teruel-espera-cien-participantes-en-la-proxima-edicion-de-la-global-game-jam",
+   "end": "2027-01-31",
+   "time": "16:00"
+  },
+  {
    "id": "homenaje-a-mecano-2027-02-13",
    "title": "Homenaje a Mecano",
    "date": "2027-02-13",
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a Mecano a cargo de su banda homenaje oficial en gira por España. Entradas desde 28 € a 37 € + GG.",
+   "desc": "Concierto tributo a Mecano en gira nacional. Entradas desde 28 € a 37 € + gg.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
+  },
+  {
+   "id": "la-hostalera-2027-02-24",
+   "title": "La hostalera",
+   "date": "2027-02-24",
+   "place": "Palacio de Exposiciones, Rubielos de Mora",
+   "zona": "provincia",
+   "cat": "Teatro",
+   "desc": "Comedia de Carlo Goldoni adaptada por Génesis Teatro dentro de la Primavera Teatral. Entradas a 6 €.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
+   "time": "20:00"
   }
  ]
 }
