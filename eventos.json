@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -84,41 +84,6 @@
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/teruel/teruel-despliega-un-centenar-de-propuestas-navidenas-para-disfrutar-en-familia",
    "end": "2027-01-06"
-  },
-  {
-   "id": "parque-infantil-de-navidad-pin-de-calamocha-2026-12-26",
-   "title": "Parque Infantil de Navidad (PIN) de Calamocha",
-   "date": "2026-12-26",
-   "place": "Pabellón ferial de Calamocha, Calamocha",
-   "zona": "provincia",
-   "cat": "Infantil",
-   "desc": "Espacio con hinchables, juegos, talleres, concursos, música, deportes y animación infantil para niños de 2 a 12 años.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/todo-listo-en-la-feria-de-calamocha-para-el-parque-infantil-de-navidad",
-   "end": "2026-12-29"
-  },
-  {
-   "id": "charla-informativa-sobre-la-planta-de-biometano-2026-12-29",
-   "title": "Charla informativa sobre la planta de biometano",
-   "date": "2026-12-29",
-   "place": "Salón de plenos del Ayuntamiento, Fuentes Claras",
-   "zona": "provincia",
-   "cat": "Charlas",
-   "desc": "Charla vecinal convocada por Stop Biogás Jiloca para analizar las claves y riesgos de la macroplanta proyectada.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/stop-biogas-jiloca-da-una-charla-en-fuentes-claras-sobre-la-planta-prevista-en-el-pueblo",
-   "time": "18:00"
-  },
-  {
-   "id": "taller-navideno-para-ninos-2026-12-29",
-   "title": "Taller navideño para niños",
-   "date": "2026-12-29",
-   "place": "Peñarroya",
-   "zona": "provincia",
-   "cat": "Infantil",
-   "desc": "Taller navideño dirigido al público infantil en la localidad de Peñarroya.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/taller-navideno-para-ninos-en-penarroya-el-29-de-diciembre/"
   },
   {
    "id": "concierto-de-la-orquesta-de-saxofones-de-teruel-2026-12-30",
