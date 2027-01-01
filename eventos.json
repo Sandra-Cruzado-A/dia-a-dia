@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -86,53 +86,6 @@
    "end": "2027-01-06"
   },
   {
-   "id": "nochevieja-infantil-con-micky-y-mini-2026-12-31",
-   "title": "Nochevieja infantil «Con Micky y Mini»",
-   "date": "2026-12-31",
-   "place": "Centro Domingo Gascón, Teruel",
-   "zona": "ciudad",
-   "cat": "Infantil",
-   "desc": "Espectáculo infantil con discomóvil, 12 gominolas y bolsa de cotillón para celebrar el fin de año.",
-   "source": "Eco de Teruel",
-   "url": "https://ecodeteruel.tv/programacion-de-navidad-jueves-31-de-diciembre/",
-   "time": "11:00"
-  },
-  {
-   "id": "san-silvestre-y-tardeo-de-nochevieja-en-monreal-2026-12-31",
-   "title": "San Silvestre y tardeo de Nochevieja en Monreal",
-   "date": "2026-12-31",
-   "place": "Pabellón polideportivo, Monreal del Campo",
-   "zona": "provincia",
-   "cat": "Deporte",
-   "desc": "Carrera San Silvestre seguida de tardeo con discomóvil y castillo de fuegos artificiales a las 21:00 h.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/comarcas/monreal-cierra-el-parque-infantil-de-navidad-con-el-gran-torneo-de-guinote",
-   "time": "16:30"
-  },
-  {
-   "id": "nochevieja-en-obon-2026-12-31",
-   "title": "Nochevieja en Obón",
-   "date": "2026-12-31",
-   "place": "Obón",
-   "zona": "provincia",
-   "cat": "Fiestas",
-   "desc": "Celebración de fin de año con San Silvestre, brindis, campanadas, teleclub y bingo.",
-   "source": "irdeocio.es",
-   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
-   "time": "18:30"
-  },
-  {
-   "id": "fiesta-de-nochevieja-en-teruel-2026-12-31",
-   "title": "Fiesta de Nochevieja en Teruel",
-   "date": "2026-12-31",
-   "place": "Plaza de la Catedral y Carpa de La Glorieta, Teruel",
-   "zona": "ciudad",
-   "cat": "Fiestas",
-   "desc": "Campanadas de bienvenida a 2027 ante el reloj de la torre de la Catedral y posterior fiesta con música en la carpa de La Glorieta.",
-   "source": "Diario de Teruel",
-   "url": "https://www.diariodeteruel.es/"
-  },
-  {
    "id": "vermout-popular-tapas-y-guinote-2027-01-01",
    "title": "Vermout Popular & Tapas y Guiñote",
    "date": "2027-01-01",
@@ -157,6 +110,18 @@
    "time": "12:30"
   },
   {
+   "id": "vermout-popular-tapas-2027-01-01",
+   "title": "Vermout Popular & Tapas",
+   "date": "2027-01-01",
+   "place": "Plaza, Obón",
+   "zona": "provincia",
+   "cat": "Fiestas",
+   "desc": "Celebración de Año Nuevo con vermut y tapas a las 12:30 h y posterior torneo de guiñote a las 17:00 h.",
+   "source": "irdeocio.es",
+   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
+   "time": "12:30"
+  },
+  {
    "id": "feria-artesana-en-el-jardin-de-najarin-2027-01-02",
    "title": "Feria artesana en el Jardín de Najarín",
    "date": "2027-01-02",
@@ -175,7 +140,7 @@
    "place": "Plaza, Obón",
    "zona": "provincia",
    "cat": "Fiestas",
-   "desc": "Comida popular con cocido, bebida y postre preparado por Dani Martín de Los Duendes. Precio: 8 €.",
+   "desc": "Comida popular con cocido, bebida y postre a cargo de Dani Martín de Los Duendes por 8 €.",
    "source": "irdeocio.es",
    "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
    "time": "14:00"
@@ -191,6 +156,17 @@
    "source": "irdeocio.es",
    "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
    "time": "14:00"
+  },
+  {
+   "id": "llegada-del-cartero-real-2027-01-02",
+   "title": "Llegada del Cartero Real",
+   "date": "2027-01-02",
+   "place": "Teruel",
+   "zona": "ciudad",
+   "cat": "Infantil",
+   "desc": "El Cartero Real visita la ciudad en comitiva para recoger las cartas de los niños dirigidas a los Reyes Magos.",
+   "source": "Eco de Teruel",
+   "url": "https://ecodeteruel.tv/"
   },
   {
    "id": "cabalgata-de-reyes-magos-2027-01-05",
@@ -258,7 +234,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Espectáculo de humor improvisado de la mano de Edu Soto. Entradas por 20 € + GG.",
+   "desc": "Show de humor improvisado protagonizado por Edu Soto. Entradas desde 20 € más gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -270,7 +246,7 @@
    "place": "Torre de las Arcas",
    "zona": "provincia",
    "cat": "Ferias",
-   "desc": "Séptima edición del evento gastronómico dedicado a la trufa negra de secano.",
+   "desc": "Séptima edición de la feria gastronómica monográfica dedicada a la trufa negra de secano.",
    "source": "irdeocio.es",
    "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
    "time": "10:00"
@@ -282,7 +258,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Representación teatral en el Teatro Marín. Entrada gratuita previa inscripción con invitación.",
+   "desc": "Representación teatral en el Teatro Marín. Espectáculo gratuito previa inscripción en fundacionibercaja.es.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -294,7 +270,7 @@
    "place": "Palacio de Exposiciones, Rubielos de Mora",
    "zona": "provincia",
    "cat": "Teatro",
-   "desc": "Montaje de Áriba Teatro que abre la Primavera Teatral. Entradas a 6 € (5 € para pensionistas).",
+   "desc": "Montaje de Áriba Teatro que abre la Primavera Teatral. Entradas a 6 € (5 € para pensionistas o abonados).",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
    "time": "20:00"
@@ -330,7 +306,7 @@
    "place": "Edificio de Bellas Artes, Teruel",
    "zona": "ciudad",
    "cat": "Otros",
-   "desc": "Encuentro donde programadores y artistas compiten para crear un videojuego completo en 48 horas.",
+   "desc": "Encuentro de desarrollo de videojuegos en el que equipos multidisciplinares crean un juego en 48 horas.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/teruel-espera-cien-participantes-en-la-proxima-edicion-de-la-global-game-jam",
    "end": "2027-01-31",
@@ -343,7 +319,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a la banda Mecano dentro de su gira. Entradas desde 28 € a 37 € + gg.",
+   "desc": "Concierto tributo a Mecano a cargo de una prestigiosa banda homenaje. Entradas de 28 € a 37 € más gastos.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -355,7 +331,7 @@
    "place": "Palacio de Exposiciones, Rubielos de Mora",
    "zona": "provincia",
    "cat": "Teatro",
-   "desc": "Adaptación de la comedia de Carlo Goldoni por la compañía Génesis Teatro. Entradas a 6 € (5 € pensionistas).",
+   "desc": "Comedia de Carlo Goldoni adaptada por Génesis Teatro en el marco de la Primavera Teatral. Entrada: 6 € (5 € reducida).",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
    "time": "20:00"
