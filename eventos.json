@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "eventos": [
   {
    "id": "exposicion-flors-i-paisatges-de-montse-boix-2026-11-14",
@@ -86,49 +86,13 @@
    "end": "2027-01-06"
   },
   {
-   "id": "vermout-popular-tapas-y-guinote-2027-01-01",
-   "title": "Vermout Popular & Tapas y Guiñote",
-   "date": "2027-01-01",
-   "place": "Plaza, Obón",
-   "zona": "provincia",
-   "cat": "Fiestas",
-   "desc": "Celebración de Año Nuevo con vermut y tapas a las 12:30 h y torneo de guiñote a partir de las 17:00 h.",
-   "source": "irdeocio.es",
-   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
-   "time": "12:30"
-  },
-  {
-   "id": "vermout-popular-tapas-en-obon-2027-01-01",
-   "title": "Vermout Popular & Tapas en Obón",
-   "date": "2027-01-01",
-   "place": "Plaza, Obón",
-   "zona": "provincia",
-   "cat": "Fiestas",
-   "desc": "Celebración de Año Nuevo con vermut y tapas a las 12:30 h, seguido de un Torneo de Guiñote a las 17:00 h.",
-   "source": "irdeocio.es",
-   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
-   "time": "12:30"
-  },
-  {
-   "id": "vermout-popular-tapas-2027-01-01",
-   "title": "Vermout Popular & Tapas",
-   "date": "2027-01-01",
-   "place": "Plaza, Obón",
-   "zona": "provincia",
-   "cat": "Fiestas",
-   "desc": "Celebración de Año Nuevo con vermut y tapas a las 12:30 h y posterior torneo de guiñote a las 17:00 h.",
-   "source": "irdeocio.es",
-   "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
-   "time": "12:30"
-  },
-  {
    "id": "feria-artesana-en-el-jardin-de-najarin-2027-01-02",
    "title": "Feria artesana en el Jardín de Najarín",
    "date": "2027-01-02",
-   "place": "El Jardín de Najarín (calle Hartzenbusch 7), Teruel",
+   "place": "El Jardín de Najarín, Teruel",
    "zona": "ciudad",
    "cat": "Ferias",
-   "desc": "Muestra mensual de artesanía con puestos variados y actividades culturales durante la jornada.",
+   "desc": "Mercado artesanal al aire libre con una quincena de puestos y actividades culturales.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-jardin-de-najarin-impulsa-una-feria-artesana-cada-primer-sabado-de-mes",
    "time": "11:00"
@@ -156,6 +120,18 @@
    "source": "irdeocio.es",
    "url": "https://irdeocio.es/agenda-cultural-y-ocio-de-teruel.html",
    "time": "14:00"
+  },
+  {
+   "id": "visita-del-cartero-real-2027-01-02",
+   "title": "Visita del Cartero Real",
+   "date": "2027-01-02",
+   "place": "Plaza San Juan, Teruel",
+   "zona": "ciudad",
+   "cat": "Infantil",
+   "desc": "Recogida de cartas para los Reyes Magos en calesa con pasacalles solidario y reparto de dulces.",
+   "source": "Diario de Teruel",
+   "url": "https://www.diariodeteruel.es/teruel/el-cartero-real-recogera-este-sabado-en-carroza-las-cartas-de-los-turolenses",
+   "time": "17:30"
   },
   {
    "id": "llegada-del-cartero-real-2027-01-02",
@@ -234,7 +210,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Show de humor improvisado protagonizado por Edu Soto. Entradas desde 20 € más gastos de gestión.",
+   "desc": "Espectáculo de humor improvisado de Edu Soto. Entradas por 20 € más gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "20:00"
@@ -258,7 +234,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Teatro",
-   "desc": "Representación teatral en el Teatro Marín. Espectáculo gratuito previa inscripción en fundacionibercaja.es.",
+   "desc": "Representación teatral gratuita previa inscripción en fundacionibercaja.es.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "19:30"
@@ -270,7 +246,7 @@
    "place": "Palacio de Exposiciones, Rubielos de Mora",
    "zona": "provincia",
    "cat": "Teatro",
-   "desc": "Montaje de Áriba Teatro que abre la Primavera Teatral. Entradas a 6 € (5 € para pensionistas o abonados).",
+   "desc": "Obra de Áriba Teatro que abre la Primavera Teatral. Entradas a 6 € (5 € reducida).",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
    "time": "20:00"
@@ -306,7 +282,7 @@
    "place": "Edificio de Bellas Artes, Teruel",
    "zona": "ciudad",
    "cat": "Otros",
-   "desc": "Encuentro de desarrollo de videojuegos en el que equipos multidisciplinares crean un juego en 48 horas.",
+   "desc": "Encuentro de desarrollo donde equipos multidisciplinares crean un videojuego completo en 48 horas.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/teruel-espera-cien-participantes-en-la-proxima-edicion-de-la-global-game-jam",
    "end": "2027-01-31",
@@ -319,7 +295,7 @@
    "place": "Teatro Marín, Teruel",
    "zona": "ciudad",
    "cat": "Música",
-   "desc": "Concierto tributo a Mecano a cargo de una prestigiosa banda homenaje. Entradas de 28 € a 37 € más gastos.",
+   "desc": "Concierto tributo a las canciones de Mecano. Entradas desde 28 € a 37 € más gastos de gestión.",
    "source": "Teatro Marín",
    "url": "https://teatromarin.es/programacion/",
    "time": "17:00"
@@ -331,7 +307,7 @@
    "place": "Palacio de Exposiciones, Rubielos de Mora",
    "zona": "provincia",
    "cat": "Teatro",
-   "desc": "Comedia de Carlo Goldoni adaptada por Génesis Teatro en el marco de la Primavera Teatral. Entrada: 6 € (5 € reducida).",
+   "desc": "Comedia de Carlo Goldoni adaptada por Génesis Teatro dentro del ciclo Primavera Teatral. Entrada 6 €.",
    "source": "Diario de Teruel",
    "url": "https://www.diariodeteruel.es/cultura/el-ciclo-primavera-teatral-llevara-cuatro-montajes-aficionados-hasta-rubielos",
    "time": "20:00"
